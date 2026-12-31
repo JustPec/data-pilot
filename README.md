@@ -44,6 +44,7 @@ Todas aceitam `categoria`, `data_inicio` e `data_fim`.
 ## Painel
 
 ![Painel do Data Pilot](prints/painel.png)
+![Conversa com os dados](prints/conversa.webp)
 
 ## Limitações
 
