@@ -1,0 +1,1201 @@
+order_id;order_date;customer_id;city;category;product;quantity;unit_price;status;revenue
+1;2026-01-13;C141;Curitiba;Moda;Camiseta;2;49,9;concluído;99,8
+2;2026-10-07;C045;Salvador;Eletrônicos;Teclado;1;119,9;concluído;119,9
+3;2026-09-16;C014;Curitiba;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+4;2026-01-04;C082;Salvador;Moda;Tênis;3;229,9;concluído;689,7
+5;2026-02-22;C048;Salvador;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+6;2026-05-16;C023;Fortaleza;Casa;Cafeteira;1;199,9;pendente;199,9
+7;2026-10-10;C151;Recife;Casa;Luminária;2;89,9;concluído;179,8
+8;2026-04-27;C149;Rio de Janeiro;Eletrônicos;Teclado;2;119,9;cancelado;239,8
+9;2026-08-21;C187;Belo Horizonte;Casa;Jogo de panelas;3;259,9;concluído;779,7
+10;2026-12-26;C037;Belo Horizonte;Moda;Tênis;2;229,9;concluído;459,8
+11;2026-11-24;C286;Curitiba;Casa;Jogo de panelas;3;259,9;cancelado;779,7
+12;2026-01-17;C162;Salvador;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+13;2026-06-11;C109;Fortaleza;Moda;Mochila;4;139,9;cancelado;559,6
+14;2026-03-15;C136;Belo Horizonte;Moda;Tênis;2;229,9;concluído;459,8
+15;2026-10-27;C220;Salvador;Moda;Tênis;3;229,9;concluído;689,7
+16;2026-09-10;C047;São Paulo;Eletrônicos;Teclado;1;119,9;concluído;119,9
+17;2026-08-05;C033;Salvador;Eletrônicos;Teclado;4;119,9;concluído;479,6
+18;2026-05-09;C284;São Paulo;Casa;Cafeteira;1;199,9;concluído;199,9
+19;2026-11-25;C175;Rio de Janeiro;Moda;Tênis;3;229,9;concluído;689,7
+20;2026-05-15;C257;Belo Horizonte;Casa;Luminária;1;89,9;cancelado;89,9
+21;2026-09-17;C102;Belo Horizonte;Casa;Cafeteira;3;199,9;concluído;599,7
+22;2026-01-01;C166;Fortaleza;Moda;Mochila;1;139,9;concluído;139,9
+23;2026-05-03;C030;Curitiba;Casa;Jogo de panelas;1;259,9;concluído;259,9
+24;2026-09-30;C065;Belo Horizonte;Casa;Luminária;4;89,9;pendente;359,6
+25;2026-09-28;C217;Curitiba;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+26;2026-11-29;C192;Fortaleza;Casa;Cafeteira;4;199,9;concluído;799,6
+27;2026-06-23;C011;Curitiba;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+28;2026-01-31;C118;Rio de Janeiro;Moda;Mochila;1;139,9;cancelado;139,9
+29;2026-05-02;C143;Fortaleza;Eletrônicos;Teclado;2;119,9;concluído;239,8
+30;2026-10-23;C243;Curitiba;Moda;Mochila;4;139,9;cancelado;559,6
+31;2026-02-19;C221;Recife;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+32;2026-12-11;C051;São Paulo;Moda;Camiseta;4;49,9;concluído;199,6
+33;2026-04-09;C098;Fortaleza;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+34;2026-05-08;C039;Fortaleza;Casa;Jogo de panelas;1;259,9;concluído;259,9
+35;2026-02-17;C122;Belo Horizonte;Moda;Camiseta;4;49,9;concluído;199,6
+36;2026-01-31;C085;Salvador;Eletrônicos;Mouse sem fio;1;79,9;pendente;79,9
+37;2026-05-27;C217;Fortaleza;Casa;Jogo de panelas;2;259,9;concluído;519,8
+38;2026-10-24;C278;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+39;2026-09-15;C272;Belo Horizonte;Moda;Tênis;1;229,9;pendente;229,9
+40;2026-02-05;C035;Curitiba;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+41;2026-10-24;C021;Rio de Janeiro;Moda;Camiseta;4;49,9;concluído;199,6
+42;2026-06-11;C134;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+43;2026-12-10;C154;Fortaleza;Casa;Luminária;3;89,9;pendente;269,7
+44;2026-08-23;C289;Rio de Janeiro;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+45;2026-03-09;C179;Rio de Janeiro;Moda;Tênis;2;229,9;concluído;459,8
+46;2026-10-06;C155;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;pendente;239,7
+47;2026-05-16;C060;Rio de Janeiro;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+48;2026-06-25;C105;Porto Alegre;Moda;Camiseta;4;49,9;concluído;199,6
+49;2026-11-21;C217;Porto Alegre;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+50;2026-05-15;C083;Fortaleza;Eletrônicos;Teclado;4;119,9;concluído;479,6
+51;2026-12-20;C077;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+52;2026-03-07;C022;Porto Alegre;Eletrônicos;Mouse sem fio;3;79,9;cancelado;239,7
+53;2026-04-18;C128;Rio de Janeiro;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+54;2026-03-21;C122;Belo Horizonte;Casa;Cafeteira;2;199,9;cancelado;399,8
+55;2026-06-20;C211;Curitiba;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+56;2026-07-15;C020;Fortaleza;Moda;Camiseta;2;49,9;concluído;99,8
+57;2026-06-06;C117;Curitiba;Casa;Jogo de panelas;1;259,9;concluído;259,9
+58;2026-05-23;C036;Porto Alegre;Casa;Jogo de panelas;3;259,9;concluído;779,7
+59;2026-10-02;C170;São Paulo;Casa;Cafeteira;1;199,9;cancelado;199,9
+60;2026-10-25;C136;São Paulo;Casa;Luminária;1;89,9;concluído;89,9
+61;2026-06-10;C224;Rio de Janeiro;Casa;Cafeteira;4;199,9;cancelado;799,6
+62;2026-01-23;C224;São Paulo;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+63;2026-06-19;C161;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;concluído;359,7
+64;2026-06-17;C207;Porto Alegre;Moda;Tênis;2;229,9;concluído;459,8
+65;2026-12-13;C090;Porto Alegre;Moda;Tênis;4;229,9;concluído;919,6
+66;2026-05-27;C108;Salvador;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+67;2026-04-20;C262;Fortaleza;Casa;Cafeteira;2;199,9;concluído;399,8
+68;2026-12-06;C172;Rio de Janeiro;Casa;Cafeteira;2;199,9;concluído;399,8
+69;2026-03-17;C013;São Paulo;Eletrônicos;Fone Bluetooth;2;149,9;pendente;299,8
+70;2026-08-22;C213;Curitiba;Moda;Camiseta;4;49,9;concluído;199,6
+71;2026-12-02;C003;Rio de Janeiro;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+72;2026-08-26;C026;Curitiba;Moda;Mochila;1;139,9;concluído;139,9
+73;2026-09-29;C287;Recife;Casa;Cafeteira;4;199,9;concluído;799,6
+74;2026-08-07;C281;Fortaleza;Moda;Mochila;2;139,9;concluído;279,8
+75;2026-05-13;C127;Porto Alegre;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+76;2026-02-09;C147;Curitiba;Casa;Jogo de panelas;3;259,9;concluído;779,7
+77;2026-03-12;C078;Curitiba;Moda;Camiseta;4;49,9;concluído;199,6
+78;2026-02-02;C213;Salvador;Moda;Camiseta;3;49,9;concluído;149,7
+79;2026-04-16;C216;Salvador;Casa;Luminária;1;89,9;cancelado;89,9
+80;2026-09-02;C004;Recife;Moda;Tênis;3;229,9;concluído;689,7
+81;2026-10-07;C113;Fortaleza;Casa;Cafeteira;2;199,9;concluído;399,8
+82;2026-07-19;C173;Salvador;Casa;Luminária;2;89,9;cancelado;179,8
+83;2026-10-01;C014;Salvador;Eletrônicos;Teclado;1;119,9;concluído;119,9
+84;2026-08-25;C094;São Paulo;Casa;Luminária;3;89,9;concluído;269,7
+85;2026-06-17;C173;Salvador;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+86;2026-02-11;C241;São Paulo;Casa;Jogo de panelas;1;259,9;pendente;259,9
+87;2026-11-29;C036;São Paulo;Casa;Luminária;1;89,9;pendente;89,9
+88;2026-11-15;C079;Curitiba;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+89;2026-04-22;C239;Porto Alegre;Eletrônicos;Teclado;3;119,9;concluído;359,7
+90;2026-02-28;C084;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+91;2026-12-13;C193;Salvador;Casa;Cafeteira;2;199,9;concluído;399,8
+92;2026-05-05;C053;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+93;2026-06-27;C273;Salvador;Moda;Camiseta;3;49,9;concluído;149,7
+94;2026-01-07;C216;Fortaleza;Moda;Tênis;1;229,9;concluído;229,9
+95;2026-08-24;C079;Salvador;Casa;Cafeteira;2;199,9;concluído;399,8
+96;2026-11-12;C276;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+97;2026-05-18;C166;Curitiba;Moda;Mochila;1;139,9;concluído;139,9
+98;2026-08-26;C292;Salvador;Casa;Luminária;3;89,9;concluído;269,7
+99;2026-09-07;C109;Recife;Casa;Luminária;3;89,9;concluído;269,7
+100;2026-05-22;C285;São Paulo;Moda;Mochila;2;139,9;concluído;279,8
+101;2026-09-08;C285;Curitiba;Moda;Tênis;4;229,9;concluído;919,6
+102;2026-01-09;C048;Porto Alegre;Casa;Jogo de panelas;2;259,9;concluído;519,8
+103;2026-12-06;C298;Recife;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+104;2026-10-09;C170;Recife;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+105;2026-03-03;C099;Recife;Casa;Luminária;1;89,9;concluído;89,9
+106;2026-04-09;C111;Fortaleza;Moda;Camiseta;3;49,9;concluído;149,7
+107;2026-05-25;C052;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+108;2026-01-08;C274;Belo Horizonte;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+109;2026-05-30;C065;Fortaleza;Eletrônicos;Teclado;1;119,9;cancelado;119,9
+110;2026-08-29;C246;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+111;2026-09-02;C059;Rio de Janeiro;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+112;2026-12-18;C028;Belo Horizonte;Moda;Mochila;2;139,9;cancelado;279,8
+113;2026-05-08;C061;Salvador;Casa;Luminária;2;89,9;concluído;179,8
+114;2026-08-15;C153;Salvador;Casa;Jogo de panelas;3;259,9;concluído;779,7
+115;2026-02-20;C107;Curitiba;Eletrônicos;Teclado;3;119,9;concluído;359,7
+116;2026-03-30;C283;Rio de Janeiro;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+117;2026-11-01;C241;Porto Alegre;Casa;Cafeteira;1;199,9;concluído;199,9
+118;2026-12-26;C233;Rio de Janeiro;Moda;Tênis;2;229,9;pendente;459,8
+119;2026-12-05;C102;Salvador;Moda;Mochila;1;139,9;concluído;139,9
+120;2026-05-17;C073;Rio de Janeiro;Moda;Camiseta;1;49,9;concluído;49,9
+121;2026-10-19;C148;Fortaleza;Casa;Cafeteira;1;199,9;concluído;199,9
+122;2026-07-26;C140;Fortaleza;Casa;Cafeteira;4;199,9;concluído;799,6
+123;2026-06-15;C129;São Paulo;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+124;2026-10-28;C011;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+125;2026-09-23;C227;Porto Alegre;Eletrônicos;Mouse sem fio;2;79,9;pendente;159,8
+126;2026-09-09;C047;Fortaleza;Casa;Cafeteira;3;199,9;concluído;599,7
+127;2026-02-23;C083;Recife;Casa;Cafeteira;4;199,9;concluído;799,6
+128;2026-07-25;C282;São Paulo;Casa;Cafeteira;4;199,9;concluído;799,6
+129;2026-03-01;C207;São Paulo;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+130;2026-07-05;C256;Fortaleza;Eletrônicos;Teclado;1;119,9;concluído;119,9
+131;2026-05-28;C225;Fortaleza;Moda;Camiseta;1;49,9;concluído;49,9
+132;2026-05-03;C082;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+133;2026-02-28;C237;Rio de Janeiro;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+134;2026-09-18;C140;Salvador;Moda;Tênis;4;229,9;pendente;919,6
+135;2026-10-10;C075;Salvador;Eletrônicos;Mouse sem fio;2;79,9;pendente;159,8
+136;2026-03-11;C036;Porto Alegre;Moda;Mochila;4;139,9;concluído;559,6
+137;2026-01-02;C145;Porto Alegre;Moda;Tênis;4;229,9;cancelado;919,6
+138;2026-09-05;C177;Recife;Casa;Cafeteira;4;199,9;concluído;799,6
+139;2026-12-24;C123;Salvador;Casa;Luminária;2;89,9;cancelado;179,8
+140;2026-06-12;C243;Salvador;Casa;Luminária;4;89,9;pendente;359,6
+141;2026-09-11;C019;Belo Horizonte;Moda;Camiseta;3;49,9;cancelado;149,7
+142;2026-09-27;C234;São Paulo;Casa;Luminária;2;89,9;concluído;179,8
+143;2026-02-08;C241;Porto Alegre;Moda;Camiseta;3;49,9;concluído;149,7
+144;2026-02-11;C169;Salvador;Casa;Cafeteira;3;199,9;concluído;599,7
+145;2026-01-19;C036;Curitiba;Casa;Cafeteira;3;199,9;pendente;599,7
+146;2026-08-11;C051;Rio de Janeiro;Moda;Camiseta;4;49,9;concluído;199,6
+147;2026-01-24;C167;São Paulo;Casa;Luminária;3;89,9;concluído;269,7
+148;2026-05-06;C272;Salvador;Casa;Luminária;2;89,9;concluído;179,8
+149;2026-07-15;C124;Fortaleza;Eletrônicos;Teclado;2;119,9;concluído;239,8
+150;2026-08-24;C131;São Paulo;Moda;Tênis;4;229,9;cancelado;919,6
+151;2026-03-22;C038;Fortaleza;Moda;Mochila;3;139,9;pendente;419,7
+152;2026-08-06;C129;Fortaleza;Casa;Cafeteira;3;199,9;concluído;599,7
+153;2026-02-24;C122;Salvador;Casa;Jogo de panelas;3;259,9;concluído;779,7
+154;2026-01-12;C203;Porto Alegre;Moda;Tênis;1;229,9;concluído;229,9
+155;2026-01-26;C255;Porto Alegre;Moda;Mochila;2;139,9;concluído;279,8
+156;2026-11-22;C098;Porto Alegre;Casa;Luminária;2;89,9;concluído;179,8
+157;2026-01-21;C159;Fortaleza;Moda;Mochila;1;139,9;concluído;139,9
+158;2026-02-16;C152;Recife;Moda;Camiseta;4;49,9;concluído;199,6
+159;2026-07-07;C272;Porto Alegre;Eletrônicos;Teclado;2;119,9;concluído;239,8
+160;2026-06-23;C059;Fortaleza;Casa;Jogo de panelas;1;259,9;concluído;259,9
+161;2026-12-12;C204;Recife;Eletrônicos;Teclado;1;119,9;concluído;119,9
+162;2026-10-02;C064;Fortaleza;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+163;2026-10-27;C196;Recife;Moda;Tênis;1;229,9;concluído;229,9
+164;2026-11-14;C288;Recife;Casa;Luminária;2;89,9;concluído;179,8
+165;2026-12-25;C155;Salvador;Moda;Tênis;1;229,9;concluído;229,9
+166;2026-09-10;C060;Rio de Janeiro;Eletrônicos;Mouse sem fio;2;79,9;cancelado;159,8
+167;2026-08-21;C190;Salvador;Eletrônicos;Mouse sem fio;2;79,9;cancelado;159,8
+168;2026-09-08;C209;Porto Alegre;Moda;Camiseta;1;49,9;concluído;49,9
+169;2026-08-16;C121;Recife;Eletrônicos;Mouse sem fio;1;79,9;pendente;79,9
+170;2026-11-27;C184;São Paulo;Casa;Cafeteira;4;199,9;concluído;799,6
+171;2026-02-16;C109;São Paulo;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+172;2026-10-17;C106;Rio de Janeiro;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+173;2026-03-17;C002;Porto Alegre;Eletrônicos;Mouse sem fio;2;79,9;pendente;159,8
+174;2026-03-31;C057;São Paulo;Moda;Tênis;2;229,9;concluído;459,8
+175;2026-06-15;C009;Belo Horizonte;Eletrônicos;Teclado;3;119,9;concluído;359,7
+176;2026-09-27;C059;Rio de Janeiro;Moda;Tênis;4;229,9;concluído;919,6
+177;2026-10-31;C056;Fortaleza;Casa;Cafeteira;2;199,9;pendente;399,8
+178;2026-12-04;C267;Porto Alegre;Eletrônicos;Teclado;4;119,9;concluído;479,6
+179;2026-09-03;C206;Salvador;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+180;2026-02-11;C165;Belo Horizonte;Casa;Luminária;1;89,9;concluído;89,9
+181;2026-10-27;C281;Recife;Moda;Mochila;4;139,9;pendente;559,6
+182;2026-08-21;C259;Salvador;Moda;Tênis;1;229,9;concluído;229,9
+183;2026-11-30;C283;Curitiba;Eletrônicos;Teclado;4;119,9;concluído;479,6
+184;2026-06-23;C233;Salvador;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+185;2026-06-10;C131;Recife;Casa;Jogo de panelas;2;259,9;concluído;519,8
+186;2026-02-16;C044;Rio de Janeiro;Casa;Luminária;4;89,9;concluído;359,6
+187;2026-03-08;C285;São Paulo;Moda;Tênis;3;229,9;concluído;689,7
+188;2026-12-07;C217;São Paulo;Casa;Jogo de panelas;3;259,9;concluído;779,7
+189;2026-10-23;C260;Curitiba;Casa;Luminária;2;89,9;concluído;179,8
+190;2026-06-29;C285;Recife;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+191;2026-08-08;C288;São Paulo;Moda;Camiseta;3;49,9;concluído;149,7
+192;2026-06-08;C174;Recife;Casa;Cafeteira;1;199,9;concluído;199,9
+193;2026-12-03;C206;Rio de Janeiro;Eletrônicos;Teclado;2;119,9;concluído;239,8
+194;2026-09-29;C111;Salvador;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+195;2026-06-09;C167;Rio de Janeiro;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+196;2026-12-12;C042;Porto Alegre;Moda;Camiseta;4;49,9;concluído;199,6
+197;2026-08-15;C213;Porto Alegre;Casa;Cafeteira;2;199,9;concluído;399,8
+198;2026-08-09;C057;Porto Alegre;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+199;2026-04-23;C203;São Paulo;Casa;Luminária;1;89,9;concluído;89,9
+200;2026-05-11;C149;Recife;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+201;2026-03-31;C067;Salvador;Moda;Tênis;2;229,9;concluído;459,8
+202;2026-02-06;C204;São Paulo;Moda;Tênis;4;229,9;concluído;919,6
+203;2026-10-22;C220;Salvador;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+204;2026-06-16;C088;Fortaleza;Casa;Luminária;3;89,9;concluído;269,7
+205;2026-08-12;C206;Rio de Janeiro;Eletrônicos;Fone Bluetooth;4;149,9;cancelado;599,6
+206;2026-04-24;C171;Belo Horizonte;Moda;Tênis;1;229,9;concluído;229,9
+207;2026-09-19;C100;Recife;Eletrônicos;Teclado;3;119,9;concluído;359,7
+208;2026-05-01;C053;Belo Horizonte;Moda;Camiseta;3;49,9;concluído;149,7
+209;2026-12-02;C039;Belo Horizonte;Moda;Camiseta;4;49,9;concluído;199,6
+210;2026-08-18;C290;Recife;Moda;Mochila;3;139,9;concluído;419,7
+211;2026-08-15;C156;Porto Alegre;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+212;2026-08-25;C232;São Paulo;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+213;2026-11-27;C047;Salvador;Casa;Luminária;4;89,9;concluído;359,6
+214;2026-08-19;C293;Curitiba;Moda;Camiseta;3;49,9;concluído;149,7
+215;2026-02-01;C231;Rio de Janeiro;Moda;Camiseta;3;49,9;pendente;149,7
+216;2026-11-27;C089;São Paulo;Eletrônicos;Teclado;2;119,9;concluído;239,8
+217;2026-09-25;C082;Recife;Casa;Cafeteira;3;199,9;cancelado;599,7
+218;2026-06-23;C027;Recife;Casa;Jogo de panelas;1;259,9;concluído;259,9
+219;2026-07-17;C146;Porto Alegre;Moda;Mochila;2;139,9;concluído;279,8
+220;2026-03-14;C180;Porto Alegre;Moda;Mochila;4;139,9;concluído;559,6
+221;2026-06-08;C287;Salvador;Moda;Camiseta;3;49,9;cancelado;149,7
+222;2026-12-17;C270;Rio de Janeiro;Moda;Mochila;4;139,9;concluído;559,6
+223;2026-06-08;C093;Curitiba;Eletrônicos;Mouse sem fio;3;79,9;pendente;239,7
+224;2026-04-26;C071;Belo Horizonte;Casa;Luminária;1;89,9;concluído;89,9
+225;2026-10-04;C270;São Paulo;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+226;2026-11-02;C193;Belo Horizonte;Moda;Camiseta;2;49,9;concluído;99,8
+227;2026-03-26;C225;São Paulo;Moda;Mochila;4;139,9;concluído;559,6
+228;2026-08-16;C146;Fortaleza;Moda;Camiseta;2;49,9;concluído;99,8
+229;2026-04-10;C189;Fortaleza;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+230;2026-09-28;C215;Belo Horizonte;Casa;Cafeteira;2;199,9;cancelado;399,8
+231;2026-01-27;C247;Recife;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+232;2026-05-26;C043;Belo Horizonte;Moda;Camiseta;3;49,9;concluído;149,7
+233;2026-08-12;C047;Curitiba;Moda;Camiseta;4;49,9;cancelado;199,6
+234;2026-01-28;C203;Recife;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+235;2026-04-25;C015;Recife;Eletrônicos;Mouse sem fio;1;79,9;cancelado;79,9
+236;2026-03-16;C071;São Paulo;Moda;Tênis;3;229,9;cancelado;689,7
+237;2026-03-13;C241;Fortaleza;Casa;Cafeteira;1;199,9;cancelado;199,9
+238;2026-04-21;C077;Salvador;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+239;2026-03-04;C025;Curitiba;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+240;2026-02-02;C057;Fortaleza;Moda;Tênis;1;229,9;concluído;229,9
+241;2026-03-15;C150;Salvador;Moda;Camiseta;1;49,9;concluído;49,9
+242;2026-08-02;C096;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;concluído;359,7
+243;2026-09-17;C260;São Paulo;Moda;Mochila;4;139,9;cancelado;559,6
+244;2026-07-18;C192;Porto Alegre;Eletrônicos;Teclado;1;119,9;concluído;119,9
+245;2026-05-04;C054;Recife;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+246;2026-11-26;C090;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+247;2026-08-23;C019;Porto Alegre;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+248;2026-06-11;C159;Salvador;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+249;2026-05-27;C183;São Paulo;Moda;Camiseta;3;49,9;concluído;149,7
+250;2026-07-24;C226;Salvador;Casa;Jogo de panelas;3;259,9;pendente;779,7
+251;2026-09-12;C189;Porto Alegre;Casa;Cafeteira;1;199,9;concluído;199,9
+252;2026-11-05;C093;Porto Alegre;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+253;2026-06-01;C157;Fortaleza;Casa;Cafeteira;4;199,9;concluído;799,6
+254;2026-08-17;C022;Recife;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+255;2026-12-10;C208;Recife;Eletrônicos;Fone Bluetooth;2;149,9;pendente;299,8
+256;2026-12-14;C225;São Paulo;Eletrônicos;Teclado;2;119,9;concluído;239,8
+257;2026-07-05;C197;São Paulo;Moda;Tênis;2;229,9;concluído;459,8
+258;2026-08-16;C040;Belo Horizonte;Casa;Jogo de panelas;3;259,9;concluído;779,7
+259;2026-05-08;C059;São Paulo;Moda;Tênis;2;229,9;concluído;459,8
+260;2026-03-02;C135;Porto Alegre;Casa;Cafeteira;4;199,9;concluído;799,6
+261;2026-12-22;C252;Curitiba;Moda;Tênis;1;229,9;concluído;229,9
+262;2026-03-30;C228;Rio de Janeiro;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+263;2026-10-09;C278;Porto Alegre;Moda;Camiseta;3;49,9;cancelado;149,7
+264;2026-12-25;C090;Recife;Moda;Mochila;2;139,9;concluído;279,8
+265;2026-05-02;C253;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+266;2026-10-10;C067;Rio de Janeiro;Casa;Jogo de panelas;1;259,9;concluído;259,9
+267;2026-09-03;C270;Salvador;Moda;Mochila;4;139,9;cancelado;559,6
+268;2026-06-12;C038;Fortaleza;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+269;2026-10-10;C094;Belo Horizonte;Casa;Luminária;4;89,9;concluído;359,6
+270;2026-09-23;C079;Porto Alegre;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+271;2026-06-27;C266;Porto Alegre;Moda;Camiseta;1;49,9;concluído;49,9
+272;2026-05-21;C065;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+273;2026-10-25;C079;Belo Horizonte;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+274;2026-01-15;C042;São Paulo;Moda;Camiseta;3;49,9;concluído;149,7
+275;2026-11-13;C016;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+276;2026-05-06;C208;Porto Alegre;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+277;2026-08-14;C213;Fortaleza;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+278;2026-06-10;C164;Recife;Moda;Camiseta;4;49,9;concluído;199,6
+279;2026-10-15;C055;Recife;Casa;Cafeteira;2;199,9;concluído;399,8
+280;2026-05-07;C073;Rio de Janeiro;Casa;Jogo de panelas;1;259,9;concluído;259,9
+281;2026-08-03;C128;Belo Horizonte;Casa;Cafeteira;3;199,9;pendente;599,7
+282;2026-04-08;C082;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+283;2026-01-12;C047;Salvador;Casa;Jogo de panelas;4;259,9;pendente;1039,6
+284;2026-06-30;C025;São Paulo;Eletrônicos;Teclado;3;119,9;concluído;359,7
+285;2026-08-29;C147;São Paulo;Moda;Mochila;1;139,9;concluído;139,9
+286;2026-07-07;C207;Recife;Casa;Cafeteira;1;199,9;concluído;199,9
+287;2026-04-10;C186;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+288;2026-05-24;C061;Belo Horizonte;Casa;Cafeteira;1;199,9;concluído;199,9
+289;2026-07-07;C074;Curitiba;Casa;Cafeteira;4;199,9;concluído;799,6
+290;2026-03-12;C171;Fortaleza;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+291;2026-06-17;C164;Belo Horizonte;Moda;Camiseta;4;49,9;pendente;199,6
+292;2026-10-31;C173;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+293;2026-06-19;C057;Salvador;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+294;2026-11-19;C014;Fortaleza;Moda;Mochila;3;139,9;pendente;419,7
+295;2026-04-27;C027;Fortaleza;Moda;Mochila;2;139,9;concluído;279,8
+296;2026-07-14;C076;Curitiba;Moda;Mochila;1;139,9;concluído;139,9
+297;2026-04-08;C010;Fortaleza;Moda;Camiseta;3;49,9;concluído;149,7
+298;2026-04-15;C211;Fortaleza;Casa;Cafeteira;1;199,9;concluído;199,9
+299;2026-10-15;C167;Fortaleza;Moda;Camiseta;4;49,9;concluído;199,6
+300;2026-09-30;C176;Recife;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+301;2026-05-23;C286;Porto Alegre;Eletrônicos;Fone Bluetooth;2;149,9;pendente;299,8
+302;2026-12-27;C107;Fortaleza;Casa;Jogo de panelas;3;259,9;concluído;779,7
+303;2026-05-21;C148;Rio de Janeiro;Moda;Mochila;4;139,9;cancelado;559,6
+304;2026-03-16;C149;São Paulo;Casa;Jogo de panelas;3;259,9;pendente;779,7
+305;2026-08-15;C132;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+306;2026-10-15;C140;Belo Horizonte;Moda;Tênis;1;229,9;concluído;229,9
+307;2026-05-05;C026;Curitiba;Moda;Camiseta;2;49,9;concluído;99,8
+308;2026-08-30;C052;Belo Horizonte;Casa;Jogo de panelas;1;259,9;pendente;259,9
+309;2026-12-01;C244;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+310;2026-05-27;C031;Rio de Janeiro;Casa;Jogo de panelas;2;259,9;concluído;519,8
+311;2026-03-31;C214;Belo Horizonte;Moda;Camiseta;1;49,9;pendente;49,9
+312;2026-04-06;C149;São Paulo;Casa;Jogo de panelas;1;259,9;concluído;259,9
+313;2026-06-21;C146;Fortaleza;Moda;Camiseta;4;49,9;cancelado;199,6
+314;2026-08-28;C140;Curitiba;Eletrônicos;Teclado;1;119,9;concluído;119,9
+315;2026-11-28;C132;Belo Horizonte;Moda;Tênis;1;229,9;concluído;229,9
+316;2026-12-12;C099;Belo Horizonte;Casa;Cafeteira;4;199,9;cancelado;799,6
+317;2026-02-14;C206;Rio de Janeiro;Moda;Tênis;2;229,9;pendente;459,8
+318;2026-05-08;C004;Porto Alegre;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+319;2026-06-04;C299;São Paulo;Casa;Jogo de panelas;3;259,9;concluído;779,7
+320;2026-02-01;C061;Fortaleza;Moda;Camiseta;3;49,9;concluído;149,7
+321;2026-12-27;C160;Rio de Janeiro;Moda;Mochila;3;139,9;concluído;419,7
+322;2026-03-10;C245;Belo Horizonte;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+323;2026-08-01;C282;Fortaleza;Moda;Tênis;2;229,9;concluído;459,8
+324;2026-02-11;C270;Fortaleza;Moda;Mochila;3;139,9;concluído;419,7
+325;2026-02-01;C281;Curitiba;Moda;Camiseta;2;49,9;concluído;99,8
+326;2026-03-01;C106;Fortaleza;Moda;Tênis;1;229,9;cancelado;229,9
+327;2026-08-21;C068;Salvador;Casa;Luminária;4;89,9;concluído;359,6
+328;2026-12-11;C158;São Paulo;Moda;Tênis;4;229,9;concluído;919,6
+329;2026-04-22;C297;Rio de Janeiro;Eletrônicos;Teclado;1;119,9;concluído;119,9
+330;2026-10-05;C031;Rio de Janeiro;Moda;Camiseta;4;49,9;concluído;199,6
+331;2026-03-11;C216;Recife;Casa;Luminária;4;89,9;concluído;359,6
+332;2026-02-11;C277;Belo Horizonte;Casa;Jogo de panelas;3;259,9;concluído;779,7
+333;2026-09-28;C066;Curitiba;Moda;Tênis;1;229,9;concluído;229,9
+334;2026-12-11;C279;Salvador;Casa;Jogo de panelas;4;259,9;cancelado;1039,6
+335;2026-06-27;C080;Porto Alegre;Eletrônicos;Mouse sem fio;2;79,9;pendente;159,8
+336;2026-01-17;C215;São Paulo;Moda;Camiseta;2;49,9;concluído;99,8
+337;2026-01-18;C229;São Paulo;Eletrônicos;Teclado;2;119,9;concluído;239,8
+338;2026-04-30;C277;Curitiba;Casa;Jogo de panelas;1;259,9;concluído;259,9
+339;2026-10-22;C164;Recife;Casa;Luminária;2;89,9;concluído;179,8
+340;2026-09-24;C114;Salvador;Eletrônicos;Teclado;3;119,9;concluído;359,7
+341;2026-03-31;C219;Fortaleza;Moda;Mochila;1;139,9;pendente;139,9
+342;2026-07-15;C269;Recife;Moda;Mochila;4;139,9;concluído;559,6
+343;2026-04-05;C276;Fortaleza;Casa;Jogo de panelas;2;259,9;cancelado;519,8
+344;2026-03-15;C238;São Paulo;Casa;Cafeteira;4;199,9;pendente;799,6
+345;2026-03-10;C199;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+346;2026-08-19;C190;Rio de Janeiro;Moda;Camiseta;2;49,9;concluído;99,8
+347;2026-11-06;C021;Rio de Janeiro;Casa;Cafeteira;2;199,9;cancelado;399,8
+348;2026-12-10;C287;Curitiba;Moda;Mochila;4;139,9;concluído;559,6
+349;2026-01-08;C109;Curitiba;Casa;Jogo de panelas;1;259,9;concluído;259,9
+350;2026-12-23;C105;Salvador;Casa;Luminária;2;89,9;concluído;179,8
+351;2026-08-27;C274;Recife;Casa;Jogo de panelas;3;259,9;concluído;779,7
+352;2026-08-27;C051;Fortaleza;Moda;Tênis;3;229,9;cancelado;689,7
+353;2026-07-31;C024;Curitiba;Casa;Jogo de panelas;2;259,9;concluído;519,8
+354;2026-10-24;C214;Porto Alegre;Moda;Mochila;2;139,9;concluído;279,8
+355;2026-10-19;C126;Fortaleza;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+356;2026-11-25;C252;Fortaleza;Casa;Cafeteira;2;199,9;concluído;399,8
+357;2026-03-13;C280;Fortaleza;Casa;Luminária;2;89,9;cancelado;179,8
+358;2026-01-31;C269;São Paulo;Moda;Mochila;1;139,9;pendente;139,9
+359;2026-01-04;C212;Belo Horizonte;Moda;Camiseta;2;49,9;concluído;99,8
+360;2026-04-22;C259;Fortaleza;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+361;2026-11-12;C248;Fortaleza;Moda;Mochila;1;139,9;concluído;139,9
+362;2026-01-07;C009;Porto Alegre;Moda;Tênis;3;229,9;concluído;689,7
+363;2026-08-09;C092;Rio de Janeiro;Moda;Mochila;1;139,9;concluído;139,9
+364;2026-11-14;C270;Porto Alegre;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+365;2026-07-11;C208;Fortaleza;Casa;Luminária;2;89,9;pendente;179,8
+366;2026-12-17;C042;São Paulo;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+367;2026-09-01;C029;São Paulo;Casa;Cafeteira;2;199,9;concluído;399,8
+368;2026-06-19;C290;Rio de Janeiro;Casa;Cafeteira;1;199,9;concluído;199,9
+369;2026-09-01;C139;São Paulo;Moda;Mochila;1;139,9;concluído;139,9
+370;2026-10-16;C017;Belo Horizonte;Casa;Cafeteira;3;199,9;concluído;599,7
+371;2026-03-15;C204;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;concluído;359,7
+372;2026-07-19;C277;Recife;Eletrônicos;Teclado;4;119,9;concluído;479,6
+373;2026-02-10;C257;Recife;Eletrônicos;Teclado;1;119,9;concluído;119,9
+374;2026-06-24;C204;Recife;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+375;2026-04-27;C183;Salvador;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+376;2026-07-14;C044;Porto Alegre;Moda;Mochila;2;139,9;concluído;279,8
+377;2026-03-20;C195;Belo Horizonte;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+378;2026-01-03;C158;Fortaleza;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+379;2026-02-14;C096;Salvador;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+380;2026-02-22;C014;Rio de Janeiro;Moda;Tênis;3;229,9;concluído;689,7
+381;2026-06-16;C198;São Paulo;Moda;Mochila;3;139,9;concluído;419,7
+382;2026-10-14;C125;Belo Horizonte;Eletrônicos;Teclado;4;119,9;concluído;479,6
+383;2026-05-18;C253;Belo Horizonte;Casa;Jogo de panelas;1;259,9;concluído;259,9
+384;2026-06-03;C248;Rio de Janeiro;Casa;Jogo de panelas;3;259,9;concluído;779,7
+385;2026-11-17;C254;Curitiba;Eletrônicos;Teclado;4;119,9;concluído;479,6
+386;2026-07-22;C171;Salvador;Casa;Luminária;3;89,9;concluído;269,7
+387;2026-11-01;C070;Porto Alegre;Casa;Cafeteira;3;199,9;concluído;599,7
+388;2026-09-03;C161;Belo Horizonte;Moda;Camiseta;4;49,9;pendente;199,6
+389;2026-12-22;C252;Curitiba;Casa;Cafeteira;3;199,9;concluído;599,7
+390;2026-02-28;C289;Curitiba;Casa;Jogo de panelas;2;259,9;concluído;519,8
+391;2026-08-25;C108;Fortaleza;Moda;Camiseta;3;49,9;cancelado;149,7
+392;2026-12-11;C256;Belo Horizonte;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+393;2026-08-05;C194;Rio de Janeiro;Moda;Camiseta;4;49,9;pendente;199,6
+394;2026-07-25;C274;Salvador;Casa;Cafeteira;1;199,9;concluído;199,9
+395;2026-10-02;C044;Rio de Janeiro;Casa;Cafeteira;2;199,9;concluído;399,8
+396;2026-11-28;C023;Salvador;Casa;Luminária;3;89,9;pendente;269,7
+397;2026-01-06;C051;Porto Alegre;Casa;Luminária;2;89,9;concluído;179,8
+398;2026-10-25;C295;Curitiba;Moda;Mochila;4;139,9;concluído;559,6
+399;2026-10-29;C257;Belo Horizonte;Casa;Cafeteira;3;199,9;pendente;599,7
+400;2026-06-01;C213;Rio de Janeiro;Casa;Luminária;1;89,9;cancelado;89,9
+401;2026-06-28;C160;Recife;Moda;Camiseta;4;49,9;concluído;199,6
+402;2026-06-28;C244;Rio de Janeiro;Moda;Tênis;4;229,9;concluído;919,6
+403;2026-02-04;C154;São Paulo;Casa;Jogo de panelas;1;259,9;concluído;259,9
+404;2026-02-25;C085;Curitiba;Casa;Cafeteira;2;199,9;concluído;399,8
+405;2026-08-07;C237;Curitiba;Casa;Cafeteira;4;199,9;concluído;799,6
+406;2026-12-03;C222;Salvador;Eletrônicos;Teclado;1;119,9;concluído;119,9
+407;2026-10-31;C220;Salvador;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+408;2026-12-27;C033;Rio de Janeiro;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+409;2026-02-28;C135;Fortaleza;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+410;2026-10-28;C059;Recife;Moda;Tênis;3;229,9;cancelado;689,7
+411;2026-12-11;C153;Rio de Janeiro;Moda;Camiseta;2;49,9;concluído;99,8
+412;2026-03-01;C094;Recife;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+413;2026-03-12;C295;Salvador;Casa;Cafeteira;4;199,9;concluído;799,6
+414;2026-12-22;C089;Belo Horizonte;Moda;Mochila;4;139,9;concluído;559,6
+415;2026-08-19;C028;Recife;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+416;2026-10-15;C259;Fortaleza;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+417;2026-08-16;C251;Belo Horizonte;Casa;Cafeteira;1;199,9;concluído;199,9
+418;2026-01-17;C141;Curitiba;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+419;2026-09-11;C282;Rio de Janeiro;Casa;Cafeteira;1;199,9;concluído;199,9
+420;2026-10-05;C022;Fortaleza;Moda;Tênis;2;229,9;pendente;459,8
+421;2026-12-01;C127;Porto Alegre;Eletrônicos;Teclado;1;119,9;concluído;119,9
+422;2026-08-13;C061;Curitiba;Casa;Luminária;2;89,9;cancelado;179,8
+423;2026-06-29;C220;Belo Horizonte;Moda;Mochila;2;139,9;concluído;279,8
+424;2026-10-19;C180;Porto Alegre;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+425;2026-05-29;C294;Porto Alegre;Moda;Tênis;1;229,9;concluído;229,9
+426;2026-05-22;C065;Belo Horizonte;Casa;Luminária;2;89,9;concluído;179,8
+427;2026-12-13;C202;Fortaleza;Casa;Luminária;2;89,9;concluído;179,8
+428;2026-08-01;C193;Fortaleza;Casa;Cafeteira;1;199,9;concluído;199,9
+429;2026-09-21;C143;Recife;Eletrônicos;Mouse sem fio;4;79,9;pendente;319,6
+430;2026-01-02;C048;Fortaleza;Casa;Cafeteira;3;199,9;cancelado;599,7
+431;2026-04-22;C220;Curitiba;Moda;Tênis;4;229,9;concluído;919,6
+432;2026-10-08;C296;Belo Horizonte;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+433;2026-01-24;C051;Fortaleza;Moda;Camiseta;1;49,9;concluído;49,9
+434;2026-08-22;C001;Salvador;Eletrônicos;Mouse sem fio;2;79,9;pendente;159,8
+435;2026-06-04;C082;Porto Alegre;Eletrônicos;Teclado;1;119,9;concluído;119,9
+436;2026-07-10;C085;São Paulo;Casa;Luminária;4;89,9;concluído;359,6
+437;2026-04-30;C220;Rio de Janeiro;Moda;Mochila;1;139,9;concluído;139,9
+438;2026-03-09;C116;Fortaleza;Casa;Luminária;1;89,9;concluído;89,9
+439;2026-08-05;C068;Fortaleza;Casa;Luminária;1;89,9;concluído;89,9
+440;2026-02-22;C053;Recife;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+441;2026-03-10;C074;Rio de Janeiro;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+442;2026-06-29;C110;Belo Horizonte;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+443;2026-02-14;C052;Belo Horizonte;Casa;Luminária;1;89,9;concluído;89,9
+444;2026-08-08;C162;Belo Horizonte;Casa;Jogo de panelas;2;259,9;concluído;519,8
+445;2026-10-11;C146;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+446;2026-04-07;C201;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+447;2026-07-17;C058;Curitiba;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+448;2026-01-07;C185;Recife;Eletrônicos;Teclado;2;119,9;concluído;239,8
+449;2026-07-07;C280;Belo Horizonte;Moda;Tênis;4;229,9;pendente;919,6
+450;2026-10-28;C035;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+451;2026-09-17;C147;Salvador;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+452;2026-10-02;C276;Belo Horizonte;Eletrônicos;Teclado;3;119,9;concluído;359,7
+453;2026-04-15;C080;Recife;Eletrônicos;Teclado;4;119,9;concluído;479,6
+454;2026-11-26;C034;Porto Alegre;Moda;Mochila;4;139,9;concluído;559,6
+455;2026-05-06;C045;Salvador;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+456;2026-06-08;C090;Rio de Janeiro;Moda;Camiseta;1;49,9;concluído;49,9
+457;2026-03-25;C255;Recife;Moda;Camiseta;3;49,9;concluído;149,7
+458;2026-05-18;C061;São Paulo;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+459;2026-02-02;C135;Rio de Janeiro;Casa;Cafeteira;4;199,9;concluído;799,6
+460;2026-09-13;C291;Belo Horizonte;Casa;Luminária;3;89,9;concluído;269,7
+461;2026-12-12;C060;Curitiba;Eletrônicos;Teclado;1;119,9;concluído;119,9
+462;2026-01-24;C242;Recife;Eletrônicos;Fone Bluetooth;4;149,9;pendente;599,6
+463;2026-10-11;C215;Curitiba;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+464;2026-05-19;C040;Recife;Moda;Tênis;1;229,9;concluído;229,9
+465;2026-04-25;C265;São Paulo;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+466;2026-06-09;C168;Rio de Janeiro;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+467;2026-10-16;C156;Curitiba;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+468;2026-10-07;C126;Belo Horizonte;Casa;Luminária;1;89,9;pendente;89,9
+469;2026-10-05;C178;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+470;2026-06-07;C054;Curitiba;Moda;Tênis;2;229,9;concluído;459,8
+471;2026-12-31;C144;Rio de Janeiro;Eletrônicos;Fone Bluetooth;1;149,9;pendente;149,9
+472;2026-12-25;C191;Fortaleza;Moda;Tênis;1;229,9;concluído;229,9
+473;2026-11-23;C202;Rio de Janeiro;Moda;Camiseta;1;49,9;concluído;49,9
+474;2026-05-30;C134;Recife;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+475;2026-06-12;C232;Porto Alegre;Moda;Tênis;2;229,9;concluído;459,8
+476;2026-10-27;C056;Belo Horizonte;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+477;2026-07-28;C062;Recife;Casa;Jogo de panelas;2;259,9;concluído;519,8
+478;2026-03-03;C047;Belo Horizonte;Casa;Jogo de panelas;3;259,9;cancelado;779,7
+479;2026-01-21;C111;Recife;Moda;Mochila;2;139,9;concluído;279,8
+480;2026-07-22;C263;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+481;2026-07-27;C232;Curitiba;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+482;2026-01-07;C032;Curitiba;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+483;2026-12-18;C044;Porto Alegre;Casa;Jogo de panelas;1;259,9;concluído;259,9
+484;2026-11-27;C228;Belo Horizonte;Eletrônicos;Fone Bluetooth;1;149,9;cancelado;149,9
+485;2026-01-22;C237;São Paulo;Casa;Luminária;2;89,9;pendente;179,8
+486;2026-07-22;C255;São Paulo;Casa;Cafeteira;4;199,9;concluído;799,6
+487;2026-04-20;C096;Porto Alegre;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+488;2026-11-11;C126;Porto Alegre;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+489;2026-02-01;C045;Porto Alegre;Moda;Tênis;4;229,9;concluído;919,6
+490;2026-09-27;C128;São Paulo;Eletrônicos;Teclado;4;119,9;concluído;479,6
+491;2026-10-06;C249;Recife;Casa;Jogo de panelas;3;259,9;concluído;779,7
+492;2026-06-13;C113;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+493;2026-07-03;C300;Curitiba;Casa;Cafeteira;2;199,9;concluído;399,8
+494;2026-05-17;C274;São Paulo;Moda;Camiseta;2;49,9;concluído;99,8
+495;2026-03-30;C091;Curitiba;Casa;Jogo de panelas;3;259,9;cancelado;779,7
+496;2026-10-30;C015;Recife;Moda;Tênis;2;229,9;concluído;459,8
+497;2026-10-05;C159;Belo Horizonte;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+498;2026-11-05;C113;São Paulo;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+499;2026-03-08;C175;Belo Horizonte;Moda;Camiseta;3;49,9;concluído;149,7
+500;2026-12-27;C073;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;pendente;359,7
+501;2026-12-06;C203;Rio de Janeiro;Casa;Cafeteira;3;199,9;concluído;599,7
+502;2026-08-12;C250;Recife;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+503;2026-11-11;C183;Curitiba;Moda;Mochila;2;139,9;concluído;279,8
+504;2026-05-31;C066;Belo Horizonte;Moda;Mochila;1;139,9;pendente;139,9
+505;2026-10-18;C017;Belo Horizonte;Moda;Tênis;3;229,9;pendente;689,7
+506;2026-11-24;C290;Rio de Janeiro;Moda;Camiseta;4;49,9;concluído;199,6
+507;2026-05-02;C178;Recife;Moda;Camiseta;2;49,9;concluído;99,8
+508;2026-12-10;C172;Fortaleza;Eletrônicos;Teclado;1;119,9;concluído;119,9
+509;2026-02-04;C180;Porto Alegre;Eletrônicos;Teclado;1;119,9;concluído;119,9
+510;2026-08-13;C215;Belo Horizonte;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+511;2026-10-07;C193;Rio de Janeiro;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+512;2026-12-18;C116;Belo Horizonte;Moda;Mochila;4;139,9;concluído;559,6
+513;2026-01-11;C164;Porto Alegre;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+514;2026-03-24;C039;Rio de Janeiro;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+515;2026-12-27;C016;Salvador;Moda;Tênis;2;229,9;concluído;459,8
+516;2026-01-28;C052;Recife;Casa;Luminária;2;89,9;pendente;179,8
+517;2026-10-11;C277;Porto Alegre;Casa;Cafeteira;3;199,9;concluído;599,7
+518;2026-07-21;C293;Fortaleza;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+519;2026-02-14;C151;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+520;2026-11-23;C150;Rio de Janeiro;Eletrônicos;Fone Bluetooth;4;149,9;cancelado;599,6
+521;2026-08-30;C251;Porto Alegre;Casa;Jogo de panelas;1;259,9;concluído;259,9
+522;2026-07-09;C196;Recife;Casa;Luminária;2;89,9;concluído;179,8
+523;2026-08-27;C135;Curitiba;Casa;Jogo de panelas;3;259,9;concluído;779,7
+524;2026-12-08;C050;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+525;2026-04-27;C284;São Paulo;Casa;Cafeteira;4;199,9;cancelado;799,6
+526;2026-12-18;C244;Curitiba;Casa;Cafeteira;4;199,9;concluído;799,6
+527;2026-01-18;C258;Belo Horizonte;Casa;Cafeteira;1;199,9;pendente;199,9
+528;2026-03-27;C109;Curitiba;Casa;Luminária;2;89,9;concluído;179,8
+529;2026-08-11;C104;Belo Horizonte;Eletrônicos;Teclado;3;119,9;concluído;359,7
+530;2026-02-14;C199;Salvador;Moda;Camiseta;3;49,9;cancelado;149,7
+531;2026-01-07;C268;Salvador;Moda;Tênis;1;229,9;concluído;229,9
+532;2026-10-29;C299;Rio de Janeiro;Eletrônicos;Teclado;1;119,9;concluído;119,9
+533;2026-10-02;C177;Salvador;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+534;2026-11-08;C243;São Paulo;Casa;Cafeteira;2;199,9;concluído;399,8
+535;2026-11-08;C206;São Paulo;Eletrônicos;Teclado;4;119,9;cancelado;479,6
+536;2026-05-02;C026;Fortaleza;Casa;Cafeteira;3;199,9;cancelado;599,7
+537;2026-06-05;C160;Porto Alegre;Eletrônicos;Mouse sem fio;4;79,9;cancelado;319,6
+538;2026-04-27;C069;Porto Alegre;Moda;Camiseta;4;49,9;concluído;199,6
+539;2026-08-02;C046;Curitiba;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+540;2026-09-06;C265;Recife;Casa;Cafeteira;1;199,9;concluído;199,9
+541;2026-06-09;C260;Salvador;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+542;2026-01-15;C089;Curitiba;Moda;Mochila;2;139,9;cancelado;279,8
+543;2026-08-22;C026;Recife;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+544;2026-07-23;C064;São Paulo;Casa;Cafeteira;2;199,9;concluído;399,8
+545;2026-04-01;C243;Recife;Moda;Tênis;3;229,9;concluído;689,7
+546;2026-12-19;C047;Porto Alegre;Casa;Cafeteira;1;199,9;concluído;199,9
+547;2026-04-20;C114;Curitiba;Eletrônicos;Teclado;2;119,9;concluído;239,8
+548;2026-01-11;C005;Fortaleza;Casa;Cafeteira;2;199,9;concluído;399,8
+549;2026-04-25;C130;Porto Alegre;Moda;Camiseta;3;49,9;concluído;149,7
+550;2026-08-24;C130;Curitiba;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+551;2026-07-23;C300;Rio de Janeiro;Moda;Mochila;1;139,9;concluído;139,9
+552;2026-10-15;C145;Porto Alegre;Moda;Tênis;1;229,9;concluído;229,9
+553;2026-11-24;C167;Porto Alegre;Casa;Jogo de panelas;3;259,9;concluído;779,7
+554;2026-04-07;C077;Curitiba;Moda;Tênis;1;229,9;cancelado;229,9
+555;2026-12-05;C164;Belo Horizonte;Moda;Tênis;1;229,9;concluído;229,9
+556;2026-08-03;C208;Salvador;Casa;Jogo de panelas;1;259,9;concluído;259,9
+557;2026-06-25;C114;Fortaleza;Moda;Camiseta;3;49,9;concluído;149,7
+558;2026-10-13;C093;Porto Alegre;Eletrônicos;Teclado;1;119,9;concluído;119,9
+559;2026-10-14;C094;Recife;Moda;Tênis;1;229,9;concluído;229,9
+560;2026-06-07;C216;Recife;Eletrônicos;Teclado;3;119,9;concluído;359,7
+561;2026-03-02;C241;São Paulo;Casa;Jogo de panelas;1;259,9;concluído;259,9
+562;2026-03-03;C196;Porto Alegre;Eletrônicos;Teclado;4;119,9;concluído;479,6
+563;2026-04-13;C176;Salvador;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+564;2026-02-11;C250;Recife;Moda;Camiseta;2;49,9;concluído;99,8
+565;2026-08-20;C141;Curitiba;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+566;2026-02-15;C067;Salvador;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+567;2026-01-03;C020;Curitiba;Casa;Jogo de panelas;3;259,9;pendente;779,7
+568;2026-04-08;C010;São Paulo;Casa;Cafeteira;2;199,9;concluído;399,8
+569;2026-03-08;C053;Salvador;Casa;Jogo de panelas;3;259,9;concluído;779,7
+570;2026-05-29;C234;Recife;Eletrônicos;Mouse sem fio;4;79,9;cancelado;319,6
+571;2026-09-08;C184;Curitiba;Eletrônicos;Mouse sem fio;2;79,9;pendente;159,8
+572;2026-04-27;C115;Belo Horizonte;Casa;Luminária;2;89,9;concluído;179,8
+573;2026-03-28;C064;Recife;Moda;Mochila;1;139,9;concluído;139,9
+574;2026-10-01;C025;São Paulo;Moda;Tênis;1;229,9;concluído;229,9
+575;2026-12-20;C060;Salvador;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+576;2026-08-31;C079;Curitiba;Moda;Tênis;1;229,9;concluído;229,9
+577;2026-12-06;C267;Porto Alegre;Moda;Camiseta;2;49,9;concluído;99,8
+578;2026-11-13;C061;Porto Alegre;Eletrônicos;Teclado;1;119,9;concluído;119,9
+579;2026-11-08;C103;Porto Alegre;Casa;Luminária;2;89,9;concluído;179,8
+580;2026-03-24;C021;Fortaleza;Casa;Jogo de panelas;2;259,9;concluído;519,8
+581;2026-05-01;C002;São Paulo;Casa;Jogo de panelas;1;259,9;cancelado;259,9
+582;2026-09-10;C077;Rio de Janeiro;Moda;Mochila;1;139,9;concluído;139,9
+583;2026-11-26;C119;Fortaleza;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+584;2026-03-31;C021;Porto Alegre;Eletrônicos;Fone Bluetooth;3;149,9;cancelado;449,7
+585;2026-03-01;C049;São Paulo;Casa;Jogo de panelas;1;259,9;cancelado;259,9
+586;2026-03-29;C169;Recife;Moda;Mochila;4;139,9;pendente;559,6
+587;2026-02-17;C191;Recife;Casa;Cafeteira;2;199,9;concluído;399,8
+588;2026-05-20;C198;Fortaleza;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+589;2026-03-09;C031;Belo Horizonte;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+590;2026-10-19;C225;Belo Horizonte;Moda;Tênis;4;229,9;concluído;919,6
+591;2026-12-17;C067;Fortaleza;Moda;Camiseta;4;49,9;concluído;199,6
+592;2026-01-24;C033;Porto Alegre;Casa;Jogo de panelas;3;259,9;concluído;779,7
+593;2026-10-23;C290;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+594;2026-11-13;C049;Salvador;Moda;Mochila;2;139,9;concluído;279,8
+595;2026-11-25;C198;Belo Horizonte;Moda;Mochila;1;139,9;concluído;139,9
+596;2026-08-29;C254;Belo Horizonte;Eletrônicos;Teclado;1;119,9;concluído;119,9
+597;2026-06-19;C143;São Paulo;Casa;Luminária;2;89,9;concluído;179,8
+598;2026-05-01;C041;Fortaleza;Casa;Jogo de panelas;4;259,9;cancelado;1039,6
+599;2026-09-13;C229;Recife;Casa;Luminária;1;89,9;pendente;89,9
+600;2026-01-10;C053;Salvador;Moda;Mochila;4;139,9;concluído;559,6
+601;2026-02-16;C156;Curitiba;Moda;Camiseta;4;49,9;pendente;199,6
+602;2026-04-25;C233;Recife;Casa;Luminária;4;89,9;concluído;359,6
+603;2026-08-20;C059;Rio de Janeiro;Casa;Cafeteira;2;199,9;concluído;399,8
+604;2026-05-30;C281;Recife;Casa;Cafeteira;1;199,9;concluído;199,9
+605;2026-03-13;C210;Rio de Janeiro;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+606;2026-07-21;C111;Fortaleza;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+607;2026-01-24;C064;Fortaleza;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+608;2026-09-13;C003;São Paulo;Moda;Camiseta;4;49,9;cancelado;199,6
+609;2026-04-01;C297;Belo Horizonte;Casa;Cafeteira;2;199,9;concluído;399,8
+610;2026-11-07;C165;Salvador;Moda;Mochila;4;139,9;pendente;559,6
+611;2026-05-21;C204;Recife;Moda;Camiseta;3;49,9;concluído;149,7
+612;2026-07-31;C263;Porto Alegre;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+613;2026-04-22;C103;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+614;2026-12-30;C092;Recife;Moda;Camiseta;1;49,9;concluído;49,9
+615;2026-10-26;C293;Salvador;Moda;Tênis;3;229,9;cancelado;689,7
+616;2026-09-25;C055;São Paulo;Casa;Luminária;4;89,9;concluído;359,6
+617;2026-04-13;C137;Belo Horizonte;Moda;Camiseta;3;49,9;concluído;149,7
+618;2026-12-20;C152;Curitiba;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+619;2026-11-12;C288;Curitiba;Casa;Luminária;4;89,9;concluído;359,6
+620;2026-12-21;C025;Salvador;Moda;Tênis;4;229,9;concluído;919,6
+621;2026-10-10;C028;São Paulo;Moda;Tênis;3;229,9;concluído;689,7
+622;2026-11-21;C189;Curitiba;Casa;Luminária;2;89,9;concluído;179,8
+623;2026-02-08;C096;Belo Horizonte;Eletrônicos;Teclado;1;119,9;concluído;119,9
+624;2026-10-12;C136;Belo Horizonte;Casa;Jogo de panelas;2;259,9;concluído;519,8
+625;2026-06-19;C239;Belo Horizonte;Casa;Luminária;1;89,9;concluído;89,9
+626;2026-01-27;C155;Fortaleza;Casa;Cafeteira;3;199,9;concluído;599,7
+627;2026-09-27;C113;Belo Horizonte;Moda;Tênis;1;229,9;concluído;229,9
+628;2026-10-06;C275;Salvador;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+629;2026-06-19;C170;Recife;Eletrônicos;Teclado;3;119,9;concluído;359,7
+630;2026-09-01;C288;São Paulo;Moda;Mochila;1;139,9;concluído;139,9
+631;2026-11-25;C125;São Paulo;Casa;Luminária;3;89,9;concluído;269,7
+632;2026-05-12;C277;Porto Alegre;Eletrônicos;Mouse sem fio;1;79,9;cancelado;79,9
+633;2026-09-18;C229;Fortaleza;Casa;Cafeteira;1;199,9;concluído;199,9
+634;2026-06-14;C264;Rio de Janeiro;Moda;Camiseta;1;49,9;concluído;49,9
+635;2026-01-04;C034;Curitiba;Moda;Mochila;2;139,9;cancelado;279,8
+636;2026-04-16;C276;Salvador;Casa;Luminária;1;89,9;concluído;89,9
+637;2026-08-24;C170;São Paulo;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+638;2026-10-13;C037;Curitiba;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+639;2026-07-27;C222;Recife;Casa;Cafeteira;1;199,9;concluído;199,9
+640;2026-01-04;C033;São Paulo;Eletrônicos;Teclado;1;119,9;concluído;119,9
+641;2026-05-29;C155;Rio de Janeiro;Moda;Camiseta;3;49,9;concluído;149,7
+642;2026-07-22;C016;Fortaleza;Casa;Jogo de panelas;2;259,9;concluído;519,8
+643;2026-07-20;C280;Porto Alegre;Eletrônicos;Teclado;2;119,9;concluído;239,8
+644;2026-07-11;C006;Belo Horizonte;Moda;Mochila;1;139,9;concluído;139,9
+645;2026-07-21;C276;Rio de Janeiro;Moda;Mochila;3;139,9;concluído;419,7
+646;2026-06-26;C109;Salvador;Moda;Mochila;2;139,9;concluído;279,8
+647;2026-05-10;C100;Rio de Janeiro;Eletrônicos;Teclado;2;119,9;concluído;239,8
+648;2026-10-09;C237;Rio de Janeiro;Moda;Camiseta;3;49,9;concluído;149,7
+649;2026-04-12;C298;Fortaleza;Casa;Luminária;3;89,9;concluído;269,7
+650;2026-05-01;C052;Porto Alegre;Moda;Mochila;1;139,9;cancelado;139,9
+651;2026-08-19;C169;Porto Alegre;Casa;Jogo de panelas;2;259,9;concluído;519,8
+652;2026-08-08;C087;São Paulo;Casa;Jogo de panelas;3;259,9;concluído;779,7
+653;2026-11-25;C224;Porto Alegre;Eletrônicos;Teclado;3;119,9;concluído;359,7
+654;2026-09-03;C237;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+655;2026-02-25;C090;Rio de Janeiro;Casa;Cafeteira;3;199,9;cancelado;599,7
+656;2026-04-11;C135;Rio de Janeiro;Eletrônicos;Teclado;1;119,9;cancelado;119,9
+657;2026-01-16;C298;Salvador;Moda;Mochila;2;139,9;cancelado;279,8
+658;2026-10-06;C277;Fortaleza;Moda;Tênis;2;229,9;concluído;459,8
+659;2026-05-29;C069;Fortaleza;Eletrônicos;Teclado;1;119,9;concluído;119,9
+660;2026-12-06;C123;Belo Horizonte;Moda;Camiseta;2;49,9;concluído;99,8
+661;2026-10-17;C075;Fortaleza;Eletrônicos;Teclado;3;119,9;concluído;359,7
+662;2026-02-02;C136;Recife;Casa;Luminária;2;89,9;concluído;179,8
+663;2026-07-04;C199;Fortaleza;Eletrônicos;Teclado;4;119,9;cancelado;479,6
+664;2026-06-15;C053;Porto Alegre;Eletrônicos;Teclado;3;119,9;concluído;359,7
+665;2026-07-12;C194;Recife;Moda;Camiseta;1;49,9;concluído;49,9
+666;2026-09-22;C208;Recife;Casa;Luminária;3;89,9;concluído;269,7
+667;2026-01-04;C257;Belo Horizonte;Casa;Cafeteira;4;199,9;concluído;799,6
+668;2026-11-26;C144;Curitiba;Eletrônicos;Teclado;2;119,9;concluído;239,8
+669;2026-03-02;C118;Salvador;Casa;Cafeteira;3;199,9;concluído;599,7
+670;2026-09-03;C246;Curitiba;Casa;Cafeteira;2;199,9;concluído;399,8
+671;2026-05-05;C023;Belo Horizonte;Casa;Luminária;2;89,9;concluído;179,8
+672;2026-10-21;C076;São Paulo;Moda;Camiseta;2;49,9;concluído;99,8
+673;2026-07-27;C289;São Paulo;Eletrônicos;Teclado;3;119,9;pendente;359,7
+674;2026-11-07;C242;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+675;2026-03-15;C299;Belo Horizonte;Casa;Cafeteira;3;199,9;concluído;599,7
+676;2026-08-21;C036;Curitiba;Moda;Tênis;4;229,9;concluído;919,6
+677;2026-04-14;C268;Salvador;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+678;2026-11-11;C020;Rio de Janeiro;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+679;2026-10-04;C001;Salvador;Eletrônicos;Teclado;4;119,9;concluído;479,6
+680;2026-09-29;C220;Curitiba;Eletrônicos;Teclado;4;119,9;concluído;479,6
+681;2026-10-29;C295;Rio de Janeiro;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+682;2026-02-12;C146;Salvador;Casa;Luminária;3;89,9;concluído;269,7
+683;2026-01-04;C296;Rio de Janeiro;Moda;Mochila;1;139,9;concluído;139,9
+684;2026-06-11;C210;Recife;Eletrônicos;Teclado;1;119,9;concluído;119,9
+685;2026-05-10;C134;Salvador;Moda;Mochila;3;139,9;concluído;419,7
+686;2026-04-15;C212;Fortaleza;Moda;Tênis;2;229,9;concluído;459,8
+687;2026-05-10;C158;Recife;Moda;Tênis;4;229,9;concluído;919,6
+688;2026-04-28;C229;Belo Horizonte;Moda;Camiseta;1;49,9;concluído;49,9
+689;2026-10-09;C027;Belo Horizonte;Casa;Jogo de panelas;4;259,9;pendente;1039,6
+690;2026-03-16;C242;Salvador;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+691;2026-02-10;C020;Salvador;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+692;2026-12-31;C030;Belo Horizonte;Moda;Tênis;4;229,9;concluído;919,6
+693;2026-09-23;C147;Curitiba;Eletrônicos;Teclado;1;119,9;concluído;119,9
+694;2026-12-24;C119;Belo Horizonte;Moda;Mochila;1;139,9;concluído;139,9
+695;2026-03-22;C045;Porto Alegre;Moda;Camiseta;4;49,9;concluído;199,6
+696;2026-10-28;C103;São Paulo;Casa;Jogo de panelas;1;259,9;cancelado;259,9
+697;2026-10-14;C299;Recife;Moda;Tênis;3;229,9;pendente;689,7
+698;2026-11-07;C100;Fortaleza;Casa;Luminária;4;89,9;concluído;359,6
+699;2026-07-28;C260;Rio de Janeiro;Casa;Luminária;1;89,9;concluído;89,9
+700;2026-09-20;C132;Porto Alegre;Casa;Luminária;4;89,9;pendente;359,6
+701;2026-05-05;C174;Fortaleza;Moda;Tênis;4;229,9;cancelado;919,6
+702;2026-03-01;C133;Rio de Janeiro;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+703;2026-12-26;C118;Recife;Eletrônicos;Teclado;4;119,9;pendente;479,6
+704;2026-01-05;C135;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+705;2026-06-25;C039;Belo Horizonte;Moda;Mochila;4;139,9;concluído;559,6
+706;2026-05-18;C094;Curitiba;Eletrônicos;Teclado;4;119,9;concluído;479,6
+707;2026-05-04;C136;Curitiba;Eletrônicos;Teclado;2;119,9;concluído;239,8
+708;2026-07-02;C080;Rio de Janeiro;Eletrônicos;Teclado;1;119,9;pendente;119,9
+709;2026-09-10;C004;São Paulo;Moda;Mochila;4;139,9;concluído;559,6
+710;2026-10-22;C141;Fortaleza;Casa;Jogo de panelas;2;259,9;pendente;519,8
+711;2026-07-23;C114;Belo Horizonte;Moda;Tênis;1;229,9;concluído;229,9
+712;2026-10-04;C017;Recife;Casa;Jogo de panelas;4;259,9;cancelado;1039,6
+713;2026-03-03;C266;Fortaleza;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+714;2026-04-18;C195;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;concluído;359,7
+715;2026-10-08;C135;Curitiba;Casa;Luminária;3;89,9;concluído;269,7
+716;2026-07-07;C095;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+717;2026-07-06;C206;Porto Alegre;Moda;Tênis;4;229,9;concluído;919,6
+718;2026-12-18;C118;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+719;2026-07-15;C101;Belo Horizonte;Moda;Tênis;2;229,9;concluído;459,8
+720;2026-08-04;C256;Belo Horizonte;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+721;2026-10-15;C291;São Paulo;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+722;2026-04-21;C131;Fortaleza;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+723;2026-07-04;C185;Porto Alegre;Casa;Jogo de panelas;3;259,9;concluído;779,7
+724;2026-12-14;C102;Belo Horizonte;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+725;2026-09-07;C229;Rio de Janeiro;Moda;Mochila;4;139,9;concluído;559,6
+726;2026-03-16;C086;Recife;Casa;Cafeteira;4;199,9;concluído;799,6
+727;2026-02-06;C041;Belo Horizonte;Moda;Tênis;3;229,9;concluído;689,7
+728;2026-05-30;C137;Salvador;Casa;Cafeteira;3;199,9;cancelado;599,7
+729;2026-10-28;C267;Fortaleza;Casa;Cafeteira;4;199,9;concluído;799,6
+730;2026-05-01;C129;Rio de Janeiro;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+731;2026-02-02;C243;São Paulo;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+732;2026-02-23;C135;Belo Horizonte;Moda;Camiseta;1;49,9;concluído;49,9
+733;2026-04-28;C127;Porto Alegre;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+734;2026-03-29;C015;São Paulo;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+735;2026-08-28;C277;Porto Alegre;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+736;2026-04-01;C234;Salvador;Moda;Mochila;3;139,9;cancelado;419,7
+737;2026-04-27;C046;Fortaleza;Casa;Cafeteira;3;199,9;concluído;599,7
+738;2026-06-05;C006;São Paulo;Casa;Luminária;2;89,9;concluído;179,8
+739;2026-01-05;C252;Fortaleza;Casa;Cafeteira;3;199,9;concluído;599,7
+740;2026-11-02;C119;São Paulo;Casa;Jogo de panelas;3;259,9;concluído;779,7
+741;2026-07-22;C128;Belo Horizonte;Moda;Tênis;4;229,9;cancelado;919,6
+742;2026-02-10;C217;Curitiba;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+743;2026-05-18;C212;Curitiba;Moda;Mochila;1;139,9;concluído;139,9
+744;2026-11-23;C234;Fortaleza;Casa;Luminária;3;89,9;concluído;269,7
+745;2026-06-14;C010;Belo Horizonte;Casa;Luminária;1;89,9;pendente;89,9
+746;2026-02-22;C145;Porto Alegre;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+747;2026-04-30;C047;Belo Horizonte;Moda;Camiseta;1;49,9;concluído;49,9
+748;2026-06-09;C256;Recife;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+749;2026-02-11;C075;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+750;2026-08-29;C093;Curitiba;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+751;2026-05-08;C198;Fortaleza;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+752;2026-08-24;C049;Curitiba;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+753;2026-03-23;C022;Rio de Janeiro;Casa;Jogo de panelas;3;259,9;concluído;779,7
+754;2026-07-04;C027;Curitiba;Casa;Luminária;1;89,9;concluído;89,9
+755;2026-01-08;C086;Porto Alegre;Casa;Jogo de panelas;1;259,9;concluído;259,9
+756;2026-01-22;C298;Fortaleza;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+757;2026-03-22;C256;Rio de Janeiro;Eletrônicos;Fone Bluetooth;3;149,9;pendente;449,7
+758;2026-01-31;C183;Belo Horizonte;Moda;Camiseta;1;49,9;concluído;49,9
+759;2026-10-13;C178;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+760;2026-03-10;C129;São Paulo;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+761;2026-10-05;C251;Curitiba;Moda;Tênis;2;229,9;concluído;459,8
+762;2026-08-28;C141;Belo Horizonte;Casa;Cafeteira;1;199,9;concluído;199,9
+763;2026-05-15;C278;Recife;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+764;2026-07-14;C095;São Paulo;Moda;Mochila;3;139,9;concluído;419,7
+765;2026-02-02;C276;Salvador;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+766;2026-03-20;C145;Recife;Casa;Cafeteira;4;199,9;concluído;799,6
+767;2026-09-25;C035;São Paulo;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+768;2026-02-24;C249;Curitiba;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+769;2026-12-03;C251;Porto Alegre;Moda;Tênis;1;229,9;concluído;229,9
+770;2026-02-06;C007;Curitiba;Moda;Mochila;4;139,9;pendente;559,6
+771;2026-11-24;C032;Recife;Eletrônicos;Mouse sem fio;4;79,9;cancelado;319,6
+772;2026-11-12;C137;São Paulo;Moda;Camiseta;1;49,9;cancelado;49,9
+773;2026-09-23;C050;Rio de Janeiro;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+774;2026-09-27;C128;Belo Horizonte;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+775;2026-07-03;C235;Salvador;Moda;Mochila;1;139,9;concluído;139,9
+776;2026-07-25;C259;Recife;Eletrônicos;Teclado;2;119,9;concluído;239,8
+777;2026-06-30;C162;Recife;Moda;Tênis;3;229,9;concluído;689,7
+778;2026-06-15;C124;Curitiba;Moda;Tênis;4;229,9;concluído;919,6
+779;2026-07-04;C232;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+780;2026-11-02;C009;Belo Horizonte;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+781;2026-06-11;C012;Porto Alegre;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+782;2026-03-21;C071;Porto Alegre;Casa;Jogo de panelas;3;259,9;cancelado;779,7
+783;2026-05-12;C154;Rio de Janeiro;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+784;2026-02-09;C167;Fortaleza;Eletrônicos;Teclado;2;119,9;concluído;239,8
+785;2026-10-23;C049;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+786;2026-02-10;C029;Recife;Moda;Tênis;3;229,9;cancelado;689,7
+787;2026-03-03;C117;São Paulo;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+788;2026-06-13;C277;Belo Horizonte;Moda;Camiseta;3;49,9;concluído;149,7
+789;2026-01-26;C202;Fortaleza;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+790;2026-03-17;C068;Recife;Casa;Jogo de panelas;1;259,9;concluído;259,9
+791;2026-10-08;C205;Porto Alegre;Moda;Camiseta;1;49,9;concluído;49,9
+792;2026-03-08;C070;Fortaleza;Casa;Cafeteira;2;199,9;concluído;399,8
+793;2026-04-11;C288;Curitiba;Moda;Mochila;2;139,9;concluído;279,8
+794;2026-12-17;C295;Rio de Janeiro;Casa;Jogo de panelas;1;259,9;concluído;259,9
+795;2026-06-28;C098;Recife;Casa;Jogo de panelas;3;259,9;concluído;779,7
+796;2026-03-28;C180;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+797;2026-12-17;C192;Belo Horizonte;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+798;2026-11-14;C076;Porto Alegre;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+799;2026-08-19;C242;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+800;2026-04-15;C280;Porto Alegre;Moda;Camiseta;4;49,9;concluído;199,6
+801;2026-12-24;C010;Salvador;Eletrônicos;Teclado;1;119,9;concluído;119,9
+802;2026-04-13;C139;São Paulo;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+803;2026-07-18;C139;Recife;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+804;2026-04-29;C195;Rio de Janeiro;Moda;Tênis;3;229,9;concluído;689,7
+805;2026-02-15;C096;Curitiba;Moda;Mochila;4;139,9;concluído;559,6
+806;2026-01-21;C127;Porto Alegre;Moda;Camiseta;3;49,9;concluído;149,7
+807;2026-01-10;C178;Recife;Moda;Camiseta;3;49,9;concluído;149,7
+808;2026-05-22;C032;Porto Alegre;Eletrônicos;Teclado;4;119,9;cancelado;479,6
+809;2026-05-24;C116;Belo Horizonte;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+810;2026-02-14;C196;Curitiba;Moda;Camiseta;4;49,9;concluído;199,6
+811;2026-06-09;C169;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+812;2026-10-05;C104;Belo Horizonte;Eletrônicos;Teclado;3;119,9;concluído;359,7
+813;2026-08-09;C075;Belo Horizonte;Moda;Camiseta;3;49,9;concluído;149,7
+814;2026-03-02;C095;Recife;Moda;Mochila;2;139,9;concluído;279,8
+815;2026-07-30;C156;Fortaleza;Casa;Jogo de panelas;3;259,9;concluído;779,7
+816;2026-03-09;C095;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+817;2026-11-02;C119;Curitiba;Moda;Camiseta;1;49,9;concluído;49,9
+818;2026-03-10;C258;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+819;2026-08-31;C071;Belo Horizonte;Casa;Jogo de panelas;2;259,9;concluído;519,8
+820;2026-05-19;C212;Curitiba;Casa;Luminária;2;89,9;concluído;179,8
+821;2026-08-13;C251;Recife;Eletrônicos;Fone Bluetooth;4;149,9;cancelado;599,6
+822;2026-01-22;C195;Recife;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+823;2026-11-01;C275;São Paulo;Moda;Mochila;1;139,9;concluído;139,9
+824;2026-09-23;C276;Salvador;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+825;2026-01-26;C098;Porto Alegre;Moda;Mochila;4;139,9;concluído;559,6
+826;2026-08-25;C086;Salvador;Casa;Jogo de panelas;3;259,9;concluído;779,7
+827;2026-09-22;C073;Fortaleza;Eletrônicos;Teclado;4;119,9;concluído;479,6
+828;2026-04-03;C300;Belo Horizonte;Moda;Camiseta;4;49,9;concluído;199,6
+829;2026-04-02;C233;Curitiba;Casa;Luminária;4;89,9;concluído;359,6
+830;2026-11-29;C084;Rio de Janeiro;Casa;Cafeteira;1;199,9;concluído;199,9
+831;2026-07-05;C044;Salvador;Casa;Cafeteira;2;199,9;concluído;399,8
+832;2026-03-29;C172;Belo Horizonte;Casa;Luminária;2;89,9;cancelado;179,8
+833;2026-01-27;C215;Porto Alegre;Eletrônicos;Teclado;3;119,9;concluído;359,7
+834;2026-11-17;C093;Rio de Janeiro;Casa;Jogo de panelas;2;259,9;pendente;519,8
+835;2026-05-10;C007;Fortaleza;Eletrônicos;Teclado;4;119,9;cancelado;479,6
+836;2026-11-08;C253;Curitiba;Moda;Camiseta;2;49,9;concluído;99,8
+837;2026-07-29;C227;Rio de Janeiro;Casa;Jogo de panelas;1;259,9;concluído;259,9
+838;2026-11-14;C286;Curitiba;Moda;Tênis;1;229,9;concluído;229,9
+839;2026-06-28;C019;Belo Horizonte;Eletrônicos;Teclado;1;119,9;concluído;119,9
+840;2026-06-19;C045;São Paulo;Moda;Tênis;1;229,9;concluído;229,9
+841;2026-12-11;C146;Belo Horizonte;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+842;2026-02-17;C154;Recife;Casa;Luminária;3;89,9;cancelado;269,7
+843;2026-10-09;C034;Porto Alegre;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+844;2026-06-18;C270;Salvador;Moda;Tênis;2;229,9;concluído;459,8
+845;2026-02-25;C293;Rio de Janeiro;Moda;Camiseta;4;49,9;concluído;199,6
+846;2026-05-28;C219;Recife;Moda;Mochila;3;139,9;concluído;419,7
+847;2026-03-08;C289;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+848;2026-04-30;C149;Curitiba;Eletrônicos;Teclado;1;119,9;concluído;119,9
+849;2026-03-02;C107;Salvador;Casa;Cafeteira;4;199,9;concluído;799,6
+850;2026-11-23;C109;São Paulo;Casa;Cafeteira;2;199,9;concluído;399,8
+851;2026-06-07;C154;Recife;Casa;Luminária;1;89,9;concluído;89,9
+852;2026-07-22;C292;São Paulo;Casa;Jogo de panelas;2;259,9;concluído;519,8
+853;2026-09-03;C243;São Paulo;Casa;Cafeteira;2;199,9;concluído;399,8
+854;2026-10-02;C172;Fortaleza;Moda;Tênis;4;229,9;pendente;919,6
+855;2026-06-03;C290;Recife;Eletrônicos;Teclado;1;119,9;concluído;119,9
+856;2026-07-01;C034;Belo Horizonte;Moda;Tênis;3;229,9;cancelado;689,7
+857;2026-11-17;C274;Belo Horizonte;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+858;2026-12-28;C162;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+859;2026-07-10;C232;Porto Alegre;Casa;Luminária;2;89,9;concluído;179,8
+860;2026-07-11;C020;Curitiba;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+861;2026-09-14;C079;Curitiba;Eletrônicos;Mouse sem fio;3;79,9;pendente;239,7
+862;2026-06-08;C168;Belo Horizonte;Moda;Mochila;1;139,9;cancelado;139,9
+863;2026-03-09;C106;São Paulo;Moda;Mochila;4;139,9;concluído;559,6
+864;2026-01-03;C160;São Paulo;Moda;Camiseta;1;49,9;concluído;49,9
+865;2026-09-24;C160;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+866;2026-04-13;C099;Porto Alegre;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+867;2026-03-02;C140;Belo Horizonte;Casa;Cafeteira;2;199,9;concluído;399,8
+868;2026-10-14;C264;Rio de Janeiro;Eletrônicos;Teclado;2;119,9;concluído;239,8
+869;2026-05-19;C073;Porto Alegre;Moda;Tênis;2;229,9;concluído;459,8
+870;2026-06-23;C277;Fortaleza;Casa;Cafeteira;1;199,9;concluído;199,9
+871;2026-01-26;C055;Salvador;Casa;Cafeteira;1;199,9;concluído;199,9
+872;2026-12-27;C229;Recife;Casa;Luminária;3;89,9;concluído;269,7
+873;2026-12-10;C274;Rio de Janeiro;Eletrônicos;Teclado;4;119,9;concluído;479,6
+874;2026-08-28;C050;Fortaleza;Eletrônicos;Teclado;3;119,9;concluído;359,7
+875;2026-08-29;C119;Curitiba;Moda;Tênis;2;229,9;cancelado;459,8
+876;2026-07-06;C201;Belo Horizonte;Moda;Tênis;3;229,9;concluído;689,7
+877;2026-09-07;C016;Rio de Janeiro;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+878;2026-03-29;C145;Recife;Casa;Jogo de panelas;2;259,9;concluído;519,8
+879;2026-02-24;C167;Rio de Janeiro;Casa;Cafeteira;3;199,9;concluído;599,7
+880;2026-07-31;C123;Curitiba;Casa;Cafeteira;2;199,9;pendente;399,8
+881;2026-06-24;C107;Salvador;Casa;Luminária;4;89,9;concluído;359,6
+882;2026-12-22;C121;Belo Horizonte;Casa;Cafeteira;1;199,9;concluído;199,9
+883;2026-09-07;C059;Fortaleza;Moda;Mochila;3;139,9;concluído;419,7
+884;2026-06-07;C208;Rio de Janeiro;Casa;Luminária;1;89,9;concluído;89,9
+885;2026-06-17;C254;São Paulo;Moda;Tênis;1;229,9;concluído;229,9
+886;2026-11-22;C001;Belo Horizonte;Eletrônicos;Teclado;2;119,9;concluído;239,8
+887;2026-11-12;C296;Fortaleza;Casa;Jogo de panelas;2;259,9;concluído;519,8
+888;2026-10-19;C156;Salvador;Casa;Jogo de panelas;3;259,9;pendente;779,7
+889;2026-11-10;C262;Salvador;Moda;Camiseta;2;49,9;cancelado;99,8
+890;2026-10-09;C028;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+891;2026-05-01;C222;Salvador;Casa;Luminária;3;89,9;concluído;269,7
+892;2026-08-11;C280;Curitiba;Casa;Jogo de panelas;2;259,9;concluído;519,8
+893;2026-07-16;C185;Salvador;Eletrônicos;Teclado;2;119,9;concluído;239,8
+894;2026-03-10;C006;Rio de Janeiro;Moda;Camiseta;1;49,9;concluído;49,9
+895;2026-08-12;C070;Rio de Janeiro;Casa;Cafeteira;2;199,9;concluído;399,8
+896;2026-12-23;C218;Belo Horizonte;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+897;2026-07-16;C182;Curitiba;Moda;Tênis;2;229,9;concluído;459,8
+898;2026-09-13;C122;Porto Alegre;Eletrônicos;Teclado;4;119,9;pendente;479,6
+899;2026-01-18;C020;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+900;2026-02-10;C073;Porto Alegre;Casa;Cafeteira;4;199,9;concluído;799,6
+901;2026-02-15;C126;Fortaleza;Moda;Mochila;1;139,9;concluído;139,9
+902;2026-06-09;C028;Recife;Moda;Mochila;1;139,9;concluído;139,9
+903;2026-10-21;C170;Salvador;Moda;Tênis;3;229,9;pendente;689,7
+904;2026-03-27;C019;Porto Alegre;Casa;Jogo de panelas;3;259,9;concluído;779,7
+905;2026-03-28;C294;São Paulo;Casa;Cafeteira;3;199,9;cancelado;599,7
+906;2026-05-27;C249;Rio de Janeiro;Moda;Camiseta;2;49,9;concluído;99,8
+907;2026-03-09;C144;Porto Alegre;Casa;Jogo de panelas;3;259,9;concluído;779,7
+908;2026-03-31;C078;Fortaleza;Eletrônicos;Teclado;3;119,9;cancelado;359,7
+909;2026-05-01;C249;Belo Horizonte;Casa;Cafeteira;1;199,9;concluído;199,9
+910;2026-11-01;C079;Fortaleza;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+911;2026-08-14;C086;Curitiba;Eletrônicos;Teclado;3;119,9;concluído;359,7
+912;2026-01-27;C086;Fortaleza;Casa;Luminária;4;89,9;concluído;359,6
+913;2026-09-30;C120;Salvador;Casa;Cafeteira;4;199,9;concluído;799,6
+914;2026-08-11;C007;Porto Alegre;Eletrônicos;Teclado;4;119,9;concluído;479,6
+915;2026-12-16;C022;Rio de Janeiro;Casa;Cafeteira;3;199,9;pendente;599,7
+916;2026-11-30;C140;Recife;Casa;Cafeteira;3;199,9;concluído;599,7
+917;2026-12-02;C300;Salvador;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+918;2026-12-11;C100;Recife;Moda;Camiseta;2;49,9;concluído;99,8
+919;2026-01-05;C035;São Paulo;Eletrônicos;Teclado;4;119,9;concluído;479,6
+920;2026-08-17;C180;Curitiba;Eletrônicos;Teclado;3;119,9;concluído;359,7
+921;2026-11-14;C048;São Paulo;Eletrônicos;Fone Bluetooth;2;149,9;pendente;299,8
+922;2026-12-29;C062;Rio de Janeiro;Moda;Camiseta;2;49,9;concluído;99,8
+923;2026-04-05;C057;Belo Horizonte;Moda;Mochila;3;139,9;concluído;419,7
+924;2026-11-24;C233;Porto Alegre;Moda;Camiseta;4;49,9;concluído;199,6
+925;2026-05-12;C083;Rio de Janeiro;Moda;Tênis;3;229,9;concluído;689,7
+926;2026-06-20;C031;Porto Alegre;Casa;Jogo de panelas;3;259,9;concluído;779,7
+927;2026-04-13;C202;Belo Horizonte;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+928;2026-04-22;C055;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+929;2026-10-20;C129;Fortaleza;Eletrônicos;Fone Bluetooth;1;149,9;cancelado;149,9
+930;2026-11-24;C001;São Paulo;Eletrônicos;Teclado;4;119,9;concluído;479,6
+931;2026-07-20;C295;São Paulo;Moda;Tênis;4;229,9;concluído;919,6
+932;2026-02-05;C277;Curitiba;Casa;Cafeteira;1;199,9;concluído;199,9
+933;2026-03-04;C291;Recife;Moda;Tênis;3;229,9;concluído;689,7
+934;2026-11-20;C047;Recife;Casa;Luminária;3;89,9;concluído;269,7
+935;2026-11-28;C104;Belo Horizonte;Casa;Jogo de panelas;1;259,9;pendente;259,9
+936;2026-06-03;C200;Rio de Janeiro;Moda;Camiseta;3;49,9;concluído;149,7
+937;2026-04-08;C072;São Paulo;Moda;Tênis;2;229,9;concluído;459,8
+938;2026-09-08;C200;Rio de Janeiro;Moda;Camiseta;3;49,9;concluído;149,7
+939;2026-01-19;C174;São Paulo;Casa;Luminária;3;89,9;concluído;269,7
+940;2026-03-02;C109;Fortaleza;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+941;2026-01-19;C073;Fortaleza;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+942;2026-05-05;C067;São Paulo;Moda;Camiseta;2;49,9;concluído;99,8
+943;2026-08-22;C088;Rio de Janeiro;Casa;Luminária;1;89,9;concluído;89,9
+944;2026-04-23;C033;Curitiba;Moda;Mochila;4;139,9;concluído;559,6
+945;2026-07-25;C167;Rio de Janeiro;Moda;Mochila;2;139,9;concluído;279,8
+946;2026-10-31;C089;Recife;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+947;2026-03-28;C190;Belo Horizonte;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+948;2026-03-10;C052;Salvador;Moda;Camiseta;2;49,9;concluído;99,8
+949;2026-01-04;C004;Belo Horizonte;Casa;Luminária;1;89,9;concluído;89,9
+950;2026-08-02;C244;Belo Horizonte;Moda;Tênis;2;229,9;concluído;459,8
+951;2026-08-19;C211;Curitiba;Casa;Cafeteira;2;199,9;concluído;399,8
+952;2026-04-03;C256;Rio de Janeiro;Eletrônicos;Teclado;3;119,9;concluído;359,7
+953;2026-05-01;C099;Rio de Janeiro;Eletrônicos;Teclado;1;119,9;concluído;119,9
+954;2026-04-23;C238;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+955;2026-12-17;C243;Fortaleza;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+956;2026-11-27;C187;Porto Alegre;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+957;2026-08-21;C023;Rio de Janeiro;Casa;Cafeteira;1;199,9;pendente;199,9
+958;2026-01-15;C249;Rio de Janeiro;Eletrônicos;Fone Bluetooth;1;149,9;cancelado;149,9
+959;2026-10-31;C297;Recife;Moda;Tênis;4;229,9;concluído;919,6
+960;2026-04-28;C057;Recife;Moda;Tênis;2;229,9;concluído;459,8
+961;2026-04-13;C193;Curitiba;Moda;Tênis;1;229,9;concluído;229,9
+962;2026-08-12;C075;Curitiba;Casa;Luminária;4;89,9;concluído;359,6
+963;2026-08-23;C100;Recife;Casa;Luminária;3;89,9;concluído;269,7
+964;2026-12-21;C292;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+965;2026-08-03;C088;Recife;Casa;Jogo de panelas;2;259,9;cancelado;519,8
+966;2026-11-23;C088;Curitiba;Moda;Camiseta;1;49,9;concluído;49,9
+967;2026-04-21;C243;Fortaleza;Moda;Tênis;3;229,9;concluído;689,7
+968;2026-05-07;C127;Recife;Casa;Cafeteira;4;199,9;concluído;799,6
+969;2026-10-21;C003;Salvador;Moda;Camiseta;1;49,9;concluído;49,9
+970;2026-09-16;C018;Salvador;Casa;Cafeteira;4;199,9;concluído;799,6
+971;2026-08-20;C254;Curitiba;Moda;Camiseta;1;49,9;concluído;49,9
+972;2026-07-28;C112;Belo Horizonte;Eletrônicos;Teclado;3;119,9;concluído;359,7
+973;2026-01-09;C246;Porto Alegre;Moda;Camiseta;2;49,9;concluído;99,8
+974;2026-10-26;C013;Fortaleza;Moda;Mochila;4;139,9;concluído;559,6
+975;2026-04-05;C190;Fortaleza;Moda;Tênis;1;229,9;cancelado;229,9
+976;2026-12-20;C171;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+977;2026-11-10;C278;Curitiba;Casa;Cafeteira;1;199,9;concluído;199,9
+978;2026-01-29;C264;Recife;Casa;Cafeteira;1;199,9;concluído;199,9
+979;2026-11-13;C021;Recife;Casa;Jogo de panelas;3;259,9;concluído;779,7
+980;2026-02-04;C288;Curitiba;Moda;Mochila;2;139,9;pendente;279,8
+981;2026-02-28;C245;Curitiba;Eletrônicos;Teclado;2;119,9;concluído;239,8
+982;2026-12-15;C217;Porto Alegre;Casa;Cafeteira;1;199,9;concluído;199,9
+983;2026-09-06;C257;Rio de Janeiro;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+984;2026-05-30;C232;Recife;Moda;Mochila;1;139,9;concluído;139,9
+985;2026-02-11;C201;Belo Horizonte;Casa;Luminária;3;89,9;pendente;269,7
+986;2026-03-26;C142;Rio de Janeiro;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+987;2026-11-18;C012;Porto Alegre;Eletrônicos;Teclado;4;119,9;pendente;479,6
+988;2026-08-31;C178;Salvador;Moda;Camiseta;4;49,9;concluído;199,6
+989;2026-04-07;C033;São Paulo;Eletrônicos;Mouse sem fio;2;79,9;cancelado;159,8
+990;2026-06-21;C211;Recife;Moda;Mochila;3;139,9;concluído;419,7
+991;2026-09-29;C281;Fortaleza;Moda;Mochila;4;139,9;concluído;559,6
+992;2026-03-29;C134;Curitiba;Eletrônicos;Mouse sem fio;4;79,9;concluído;319,6
+993;2026-03-17;C181;Porto Alegre;Casa;Luminária;4;89,9;pendente;359,6
+994;2026-12-31;C275;Porto Alegre;Moda;Camiseta;2;49,9;pendente;99,8
+995;2026-12-08;C079;Belo Horizonte;Moda;Mochila;2;139,9;concluído;279,8
+996;2026-03-06;C226;Porto Alegre;Casa;Cafeteira;3;199,9;concluído;599,7
+997;2026-01-18;C163;Recife;Moda;Mochila;2;139,9;concluído;279,8
+998;2026-10-01;C155;Rio de Janeiro;Moda;Camiseta;1;49,9;concluído;49,9
+999;2026-08-23;C164;Belo Horizonte;Casa;Luminária;1;89,9;pendente;89,9
+1000;2026-06-19;C152;Fortaleza;Moda;Mochila;3;139,9;pendente;419,7
+1001;2026-03-17;C290;Fortaleza;Moda;Mochila;3;139,9;concluído;419,7
+1002;2026-01-21;C072;Rio de Janeiro;Moda;Tênis;3;229,9;concluído;689,7
+1003;2026-08-17;C183;Rio de Janeiro;Moda;Camiseta;3;49,9;concluído;149,7
+1004;2026-10-26;C270;Curitiba;Moda;Camiseta;3;49,9;concluído;149,7
+1005;2026-08-17;C045;Salvador;Eletrônicos;Teclado;2;119,9;concluído;239,8
+1006;2026-09-19;C029;Recife;Moda;Mochila;4;139,9;concluído;559,6
+1007;2026-07-17;C191;São Paulo;Casa;Jogo de panelas;3;259,9;concluído;779,7
+1008;2026-10-15;C045;Curitiba;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+1009;2026-05-28;C084;Salvador;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+1010;2026-02-14;C074;Curitiba;Moda;Mochila;3;139,9;concluído;419,7
+1011;2026-02-03;C193;Rio de Janeiro;Moda;Tênis;1;229,9;concluído;229,9
+1012;2026-03-31;C285;Fortaleza;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1013;2026-10-11;C252;São Paulo;Casa;Jogo de panelas;3;259,9;cancelado;779,7
+1014;2026-10-14;C238;Curitiba;Casa;Jogo de panelas;1;259,9;concluído;259,9
+1015;2026-06-03;C242;Rio de Janeiro;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+1016;2026-11-27;C126;São Paulo;Casa;Cafeteira;1;199,9;concluído;199,9
+1017;2026-11-03;C186;Fortaleza;Casa;Luminária;4;89,9;cancelado;359,6
+1018;2026-09-01;C062;Recife;Moda;Mochila;1;139,9;cancelado;139,9
+1019;2026-01-30;C075;Recife;Eletrônicos;Teclado;4;119,9;cancelado;479,6
+1020;2026-03-25;C028;Porto Alegre;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+1021;2026-05-29;C150;Rio de Janeiro;Casa;Luminária;2;89,9;concluído;179,8
+1022;2026-11-03;C086;Recife;Eletrônicos;Fone Bluetooth;3;149,9;cancelado;449,7
+1023;2026-05-19;C186;Rio de Janeiro;Moda;Tênis;3;229,9;cancelado;689,7
+1024;2026-09-23;C145;Recife;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1025;2026-04-22;C080;Curitiba;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+1026;2026-12-20;C270;Rio de Janeiro;Moda;Mochila;4;139,9;concluído;559,6
+1027;2026-03-09;C009;Fortaleza;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+1028;2026-08-15;C268;Recife;Casa;Luminária;2;89,9;concluído;179,8
+1029;2026-03-02;C114;Belo Horizonte;Eletrônicos;Teclado;2;119,9;concluído;239,8
+1030;2026-04-18;C067;Rio de Janeiro;Casa;Luminária;4;89,9;concluído;359,6
+1031;2026-01-10;C248;Salvador;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+1032;2026-09-20;C031;Fortaleza;Eletrônicos;Teclado;1;119,9;cancelado;119,9
+1033;2026-06-04;C006;Rio de Janeiro;Eletrônicos;Fone Bluetooth;1;149,9;pendente;149,9
+1034;2026-04-13;C095;Recife;Eletrônicos;Teclado;1;119,9;concluído;119,9
+1035;2026-10-24;C179;Recife;Moda;Tênis;2;229,9;cancelado;459,8
+1036;2026-05-04;C259;Rio de Janeiro;Moda;Mochila;1;139,9;cancelado;139,9
+1037;2026-04-22;C099;Porto Alegre;Eletrônicos;Teclado;2;119,9;cancelado;239,8
+1038;2026-02-20;C110;Fortaleza;Moda;Camiseta;3;49,9;concluído;149,7
+1039;2026-12-11;C055;Belo Horizonte;Eletrônicos;Mouse sem fio;3;79,9;pendente;239,7
+1040;2026-09-21;C117;Salvador;Casa;Luminária;1;89,9;concluído;89,9
+1041;2026-08-27;C057;Belo Horizonte;Casa;Luminária;4;89,9;concluído;359,6
+1042;2026-10-13;C021;Rio de Janeiro;Moda;Tênis;3;229,9;concluído;689,7
+1043;2026-08-22;C160;Fortaleza;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1044;2026-04-07;C036;Fortaleza;Casa;Jogo de panelas;3;259,9;concluído;779,7
+1045;2026-12-11;C054;Salvador;Moda;Tênis;4;229,9;concluído;919,6
+1046;2026-03-03;C074;Salvador;Moda;Camiseta;4;49,9;concluído;199,6
+1047;2026-03-28;C034;Recife;Eletrônicos;Teclado;2;119,9;concluído;239,8
+1048;2026-03-04;C120;Salvador;Moda;Tênis;4;229,9;concluído;919,6
+1049;2026-10-31;C140;Salvador;Moda;Mochila;3;139,9;concluído;419,7
+1050;2026-09-06;C262;Porto Alegre;Moda;Tênis;2;229,9;concluído;459,8
+1051;2026-05-09;C251;Fortaleza;Eletrônicos;Fone Bluetooth;2;149,9;concluído;299,8
+1052;2026-02-20;C028;Rio de Janeiro;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1053;2026-11-06;C168;Belo Horizonte;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+1054;2026-12-05;C267;Fortaleza;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1055;2026-09-09;C259;Porto Alegre;Moda;Tênis;3;229,9;cancelado;689,7
+1056;2026-01-10;C017;Salvador;Moda;Mochila;1;139,9;concluído;139,9
+1057;2026-08-15;C236;São Paulo;Casa;Jogo de panelas;1;259,9;concluído;259,9
+1058;2026-12-28;C085;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+1059;2026-09-07;C057;Fortaleza;Moda;Tênis;4;229,9;concluído;919,6
+1060;2026-01-29;C201;Porto Alegre;Eletrônicos;Teclado;4;119,9;concluído;479,6
+1061;2026-12-13;C181;Porto Alegre;Casa;Cafeteira;3;199,9;concluído;599,7
+1062;2026-03-07;C188;Recife;Moda;Camiseta;1;49,9;concluído;49,9
+1063;2026-07-14;C050;Salvador;Moda;Tênis;3;229,9;pendente;689,7
+1064;2026-01-29;C126;Curitiba;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1065;2026-12-19;C034;Porto Alegre;Moda;Camiseta;1;49,9;concluído;49,9
+1066;2026-06-16;C020;Fortaleza;Eletrônicos;Teclado;4;119,9;concluído;479,6
+1067;2026-01-11;C241;São Paulo;Casa;Jogo de panelas;3;259,9;concluído;779,7
+1068;2026-10-21;C051;Fortaleza;Casa;Jogo de panelas;1;259,9;concluído;259,9
+1069;2026-09-12;C258;Recife;Eletrônicos;Mouse sem fio;2;79,9;concluído;159,8
+1070;2026-04-14;C255;Rio de Janeiro;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1071;2026-10-21;C206;Curitiba;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+1072;2026-10-31;C173;Porto Alegre;Moda;Camiseta;1;49,9;concluído;49,9
+1073;2026-08-07;C108;Recife;Moda;Tênis;1;229,9;concluído;229,9
+1074;2026-06-03;C222;Recife;Casa;Cafeteira;2;199,9;concluído;399,8
+1075;2026-09-21;C233;Belo Horizonte;Casa;Cafeteira;1;199,9;concluído;199,9
+1076;2026-10-23;C256;Curitiba;Moda;Camiseta;4;49,9;concluído;199,6
+1077;2026-11-11;C223;São Paulo;Moda;Mochila;2;139,9;concluído;279,8
+1078;2026-03-19;C154;Salvador;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1079;2026-04-15;C212;Porto Alegre;Eletrônicos;Teclado;3;119,9;concluído;359,7
+1080;2026-11-04;C121;Salvador;Casa;Cafeteira;2;199,9;concluído;399,8
+1081;2026-05-06;C159;Fortaleza;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1082;2026-11-28;C019;Curitiba;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1083;2026-05-23;C282;Belo Horizonte;Eletrônicos;Mouse sem fio;1;79,9;pendente;79,9
+1084;2026-01-29;C043;Recife;Casa;Luminária;3;89,9;cancelado;269,7
+1085;2026-12-10;C047;Salvador;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1086;2026-09-14;C062;Porto Alegre;Moda;Mochila;4;139,9;cancelado;559,6
+1087;2026-03-04;C161;Recife;Eletrônicos;Teclado;4;119,9;cancelado;479,6
+1088;2026-08-05;C112;Belo Horizonte;Moda;Camiseta;1;49,9;concluído;49,9
+1089;2026-07-29;C131;São Paulo;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+1090;2026-06-12;C280;Salvador;Moda;Camiseta;4;49,9;concluído;199,6
+1091;2026-07-05;C244;Recife;Casa;Luminária;3;89,9;concluído;269,7
+1092;2026-12-06;C028;Curitiba;Moda;Camiseta;3;49,9;concluído;149,7
+1093;2026-12-25;C186;Rio de Janeiro;Casa;Cafeteira;2;199,9;cancelado;399,8
+1094;2026-07-21;C131;Porto Alegre;Casa;Luminária;1;89,9;pendente;89,9
+1095;2026-04-18;C083;Fortaleza;Eletrônicos;Mouse sem fio;3;79,9;cancelado;239,7
+1096;2026-01-18;C141;Rio de Janeiro;Moda;Tênis;4;229,9;concluído;919,6
+1097;2026-08-05;C052;Belo Horizonte;Casa;Jogo de panelas;3;259,9;concluído;779,7
+1098;2026-11-05;C281;Recife;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+1099;2026-11-25;C095;Fortaleza;Eletrônicos;Teclado;2;119,9;concluído;239,8
+1100;2026-06-06;C161;Rio de Janeiro;Eletrônicos;Teclado;1;119,9;concluído;119,9
+1101;2026-11-29;C067;Salvador;Moda;Mochila;3;139,9;concluído;419,7
+1102;2026-05-14;C089;Recife;Moda;Camiseta;3;49,9;concluído;149,7
+1103;2026-04-04;C202;Salvador;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1104;2026-11-28;C118;Rio de Janeiro;Eletrônicos;Teclado;4;119,9;concluído;479,6
+1105;2026-01-26;C206;Salvador;Moda;Camiseta;3;49,9;concluído;149,7
+1106;2026-10-18;C061;São Paulo;Casa;Luminária;4;89,9;concluído;359,6
+1107;2026-09-11;C061;Curitiba;Casa;Cafeteira;2;199,9;concluído;399,8
+1108;2026-09-11;C196;Belo Horizonte;Casa;Jogo de panelas;4;259,9;cancelado;1039,6
+1109;2026-05-25;C097;Salvador;Moda;Camiseta;2;49,9;concluído;99,8
+1110;2026-05-29;C135;Curitiba;Eletrônicos;Fone Bluetooth;4;149,9;cancelado;599,6
+1111;2026-12-17;C235;Rio de Janeiro;Casa;Cafeteira;1;199,9;concluído;199,9
+1112;2026-07-23;C109;Salvador;Casa;Cafeteira;4;199,9;concluído;799,6
+1113;2026-02-18;C286;São Paulo;Casa;Luminária;1;89,9;concluído;89,9
+1114;2026-07-01;C024;São Paulo;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+1115;2026-07-22;C190;Belo Horizonte;Casa;Jogo de panelas;1;259,9;concluído;259,9
+1116;2026-09-15;C253;Recife;Casa;Luminária;4;89,9;concluído;359,6
+1117;2026-09-29;C222;Belo Horizonte;Casa;Cafeteira;3;199,9;concluído;599,7
+1118;2026-09-13;C144;Recife;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1119;2026-05-16;C265;Recife;Casa;Cafeteira;4;199,9;cancelado;799,6
+1120;2026-09-09;C078;Fortaleza;Casa;Cafeteira;1;199,9;concluído;199,9
+1121;2026-04-04;C019;Fortaleza;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+1122;2026-03-01;C254;São Paulo;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+1123;2026-09-06;C235;Fortaleza;Moda;Mochila;1;139,9;cancelado;139,9
+1124;2026-06-28;C048;Curitiba;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+1125;2026-09-18;C140;Curitiba;Eletrônicos;Teclado;1;119,9;concluído;119,9
+1126;2026-08-02;C040;Curitiba;Moda;Camiseta;4;49,9;concluído;199,6
+1127;2026-05-26;C063;Salvador;Casa;Luminária;3;89,9;concluído;269,7
+1128;2026-03-20;C015;Rio de Janeiro;Eletrônicos;Mouse sem fio;4;79,9;cancelado;319,6
+1129;2026-08-21;C138;São Paulo;Moda;Tênis;3;229,9;pendente;689,7
+1130;2026-08-20;C167;Belo Horizonte;Moda;Mochila;2;139,9;cancelado;279,8
+1131;2026-06-15;C029;Rio de Janeiro;Moda;Tênis;4;229,9;concluído;919,6
+1132;2026-05-03;C205;Rio de Janeiro;Casa;Luminária;1;89,9;cancelado;89,9
+1133;2026-07-26;C146;Belo Horizonte;Eletrônicos;Mouse sem fio;1;79,9;concluído;79,9
+1134;2026-06-08;C068;Recife;Casa;Cafeteira;1;199,9;cancelado;199,9
+1135;2026-09-08;C229;Salvador;Moda;Camiseta;4;49,9;concluído;199,6
+1136;2026-02-16;C217;Recife;Moda;Tênis;2;229,9;concluído;459,8
+1137;2026-01-21;C263;Recife;Casa;Luminária;4;89,9;concluído;359,6
+1138;2026-03-21;C254;Rio de Janeiro;Moda;Mochila;3;139,9;concluído;419,7
+1139;2026-06-03;C077;Belo Horizonte;Eletrônicos;Mouse sem fio;3;79,9;cancelado;239,7
+1140;2026-06-01;C292;São Paulo;Moda;Tênis;1;229,9;cancelado;229,9
+1141;2026-09-19;C218;Salvador;Moda;Camiseta;1;49,9;concluído;49,9
+1142;2026-05-10;C182;Porto Alegre;Moda;Mochila;1;139,9;concluído;139,9
+1143;2026-12-05;C237;Belo Horizonte;Eletrônicos;Fone Bluetooth;2;149,9;cancelado;299,8
+1144;2026-08-02;C153;Recife;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1145;2026-05-16;C175;Belo Horizonte;Casa;Cafeteira;2;199,9;concluído;399,8
+1146;2026-05-13;C055;Salvador;Moda;Mochila;1;139,9;concluído;139,9
+1147;2026-03-29;C245;Fortaleza;Eletrônicos;Fone Bluetooth;4;149,9;cancelado;599,6
+1148;2026-09-07;C156;Recife;Moda;Mochila;4;139,9;cancelado;559,6
+1149;2026-03-11;C008;Curitiba;Eletrônicos;Fone Bluetooth;1;149,9;cancelado;149,9
+1150;2026-01-14;C108;Fortaleza;Moda;Camiseta;2;49,9;concluído;99,8
+1151;2026-10-03;C098;Rio de Janeiro;Casa;Cafeteira;3;199,9;concluído;599,7
+1152;2026-08-05;C012;Rio de Janeiro;Eletrônicos;Mouse sem fio;2;79,9;cancelado;159,8
+1153;2026-08-16;C249;Fortaleza;Moda;Mochila;1;139,9;cancelado;139,9
+1154;2026-04-14;C151;Salvador;Moda;Camiseta;1;49,9;concluído;49,9
+1155;2026-08-10;C213;Fortaleza;Eletrônicos;Teclado;3;119,9;concluído;359,7
+1156;2026-09-20;C250;Curitiba;Casa;Jogo de panelas;1;259,9;concluído;259,9
+1157;2026-06-11;C284;Rio de Janeiro;Casa;Cafeteira;3;199,9;cancelado;599,7
+1158;2026-03-01;C254;Recife;Casa;Jogo de panelas;4;259,9;concluído;1039,6
+1159;2026-05-28;C099;Fortaleza;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
+1160;2026-10-28;C174;Fortaleza;Moda;Camiseta;2;49,9;cancelado;99,8
+1161;2026-07-19;C214;Recife;Moda;Mochila;4;139,9;concluído;559,6
+1162;2026-04-17;C145;Rio de Janeiro;Eletrônicos;Teclado;4;119,9;concluído;479,6
+1163;2026-11-07;C252;Rio de Janeiro;Eletrônicos;Fone Bluetooth;4;149,9;pendente;599,6
+1164;2026-05-01;C108;São Paulo;Casa;Jogo de panelas;1;259,9;concluído;259,9
+1165;2026-12-13;C082;Belo Horizonte;Casa;Jogo de panelas;1;259,9;cancelado;259,9
+1166;2026-02-28;C117;Rio de Janeiro;Casa;Jogo de panelas;2;259,9;concluído;519,8
+1167;2026-01-24;C286;Porto Alegre;Casa;Jogo de panelas;2;259,9;cancelado;519,8
+1168;2026-12-09;C054;São Paulo;Moda;Mochila;4;139,9;concluído;559,6
+1169;2026-11-09;C053;São Paulo;Eletrônicos;Fone Bluetooth;1;149,9;concluído;149,9
+1170;2026-07-05;C081;Porto Alegre;Eletrônicos;Fone Bluetooth;4;149,9;concluído;599,6
+1171;2026-02-20;C079;Recife;Casa;Cafeteira;3;199,9;cancelado;599,7
+1172;2026-08-13;C213;São Paulo;Eletrônicos;Fone Bluetooth;2;149,9;cancelado;299,8
+1173;2026-05-27;C259;Belo Horizonte;Casa;Jogo de panelas;1;259,9;concluído;259,9
+1174;2026-07-04;C126;Belo Horizonte;Moda;Tênis;4;229,9;concluído;919,6
+1175;2026-07-31;C210;Fortaleza;Eletrônicos;Mouse sem fio;3;79,9;pendente;239,7
+1176;2026-01-06;C265;Rio de Janeiro;Casa;Luminária;1;89,9;concluído;89,9
+1177;2026-08-11;C032;Salvador;Casa;Luminária;1;89,9;concluído;89,9
+1178;2026-10-22;C030;Porto Alegre;Moda;Camiseta;4;49,9;concluído;199,6
+1179;2026-10-11;C156;Recife;Moda;Mochila;3;139,9;concluído;419,7
+1180;2026-11-09;C076;Salvador;Casa;Cafeteira;4;199,9;concluído;799,6
+1181;2026-11-13;C227;Recife;Moda;Mochila;4;139,9;concluído;559,6
+1182;2026-01-19;C276;Recife;Casa;Luminária;4;89,9;concluído;359,6
+1183;2026-09-24;C277;Porto Alegre;Moda;Camiseta;2;49,9;concluído;99,8
+1184;2026-09-24;C175;Belo Horizonte;Moda;Tênis;1;229,9;concluído;229,9
+1185;2026-05-13;C124;Porto Alegre;Moda;Mochila;4;139,9;pendente;559,6
+1186;2026-01-31;C191;Porto Alegre;Eletrônicos;Teclado;3;119,9;concluído;359,7
+1187;2026-08-18;C153;São Paulo;Moda;Camiseta;4;49,9;concluído;199,6
+1188;2026-10-25;C290;Curitiba;Eletrônicos;Teclado;3;119,9;concluído;359,7
+1189;2026-10-21;C072;Salvador;Moda;Mochila;2;139,9;concluído;279,8
+1190;2026-04-09;C185;Fortaleza;Moda;Mochila;1;139,9;concluído;139,9
+1191;2026-02-11;C048;São Paulo;Casa;Jogo de panelas;4;259,9;cancelado;1039,6
+1192;2026-08-17;C040;Recife;Casa;Luminária;4;89,9;concluído;359,6
+1193;2026-05-16;C300;Fortaleza;Moda;Tênis;4;229,9;pendente;919,6
+1194;2026-08-02;C084;Belo Horizonte;Moda;Tênis;2;229,9;concluído;459,8
+1195;2026-12-27;C263;Rio de Janeiro;Casa;Luminária;2;89,9;concluído;179,8
+1196;2026-03-22;C287;Recife;Eletrônicos;Teclado;1;119,9;concluído;119,9
+1197;2026-03-03;C190;Porto Alegre;Casa;Luminária;1;89,9;concluído;89,9
+1198;2026-06-06;C192;Porto Alegre;Eletrônicos;Mouse sem fio;3;79,9;concluído;239,7
+1199;2026-10-29;C216;São Paulo;Eletrônicos;Fone Bluetooth;3;149,9;cancelado;449,7
+1200;2026-09-08;C002;Rio de Janeiro;Eletrônicos;Fone Bluetooth;3;149,9;concluído;449,7
